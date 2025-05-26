@@ -14,7 +14,7 @@ Roadmap:
 - Add more LLM's
 - Add MCP server for controlling the shell and provide more context for the desktop
 
-Important Notice: Be cautious what you share with the online AI chat bots, consider running your LLM's laclly using Open WebUI (https://openwebui.com/)
+Important Notice: Be cautious what you share with the online AI chat bots, consider running your LLM's locally using Open WebUI (https://openwebui.com/) and Ollama (https://ollama.com/).
 
 ## Installation from gnome extension website
 https://extensions.gnome.org/extension/8224/ai-assistant/
