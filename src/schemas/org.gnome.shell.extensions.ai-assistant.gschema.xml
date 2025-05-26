@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="gnome-shell-extensions">
+	<schema id="org.gnome.shell.extensions.ai-assistant"
+		path="/org/gnome/shell/extensions/ai-assistant/">
+		<key name="use-shortcut" type="b">
+			<default>true</default>
+			<summary>Hotkey</summary>
+			<description>Enable hotkey to open the assistant view</description>
+		</key>
+		<key name="assistant-branding" type="b">
+			<default>false</default>
+			<summary>Assistant branding</summary>
+			<description>Use the official assistant branding</description>
+		</key>
+		<key name="assistant-shortcut" type="as">
+			<default><![CDATA[['<Super>Alt_L']]]></default>
+			<summary>Key combination</summary>
+			<description>Key combination to toggle the shortcuts overview</description>
+		</key>
+		<key name="auto-start" type="b">
+			<default>true</default>
+			<summary>Auto start</summary>
+			<description>Start the assistant view automatically</description>
+		</key>
+		<key name="mcp-server" type="b">
+			<default>false</default>
+			<summary>MCP server</summary>
+			<description>Enable local shell MCP server</description>
+		</key>
+		<key name="mcp-server-port" type="i">
+			<default>13323</default>
+			<summary>MCP server port</summary>
+			<description>Port to run the MCP server on</description>
+		</key>
+		<key name="window-menu" type="b">
+			<default>true</default>
+			<summary>Window menu</summary>
+			<description>Show the assistant prompts in the window context menus</description>
+		</key>
+		<key name="assistant" type="s">
+			<default>"openwebui"</default>
+			<summary>Assistant</summary>
+			<description>Select the assistant you want to use</description>
+		</key>
+		<key name="assistant-uri" type="s">
+			<default>"http://localhost:8080"</default>
+			<summary>Service URI &amp; port</summary>
+			<description>Service URI of the assistant</description>
+		</key>
+		<key name="assistant-popup" type="b">
+			<default>false</default>
+			<summary>Popup assistant</summary>
+			<description>Show assistant on prompt, leaving it hidden is useful when enabling reading the responses outloud</description>
+		</key>
+		<key name="explain-prompt" type="s">
+			<default>"Explain this"</default>
+			<summary>Explanation prompt</summary>
+			<description>Explanation prompt used to prefix the applicable menu item</description>
+		</key>
+		<key name="summarize-prompt" type="s">
+			<default>"Summarize this"</default>
+			<summary>Summarization prompt</summary>
+			<description>Summarization prompt used to prefix the applicable menu item</description>
+		</key>
+		<key name="translate-prompt" type="s">
+			<default>"Translate this"</default>
+			<summary>Translation prompt</summary>
+			<description>Translation prompt used to prefix the applicable menu item</description>
+		</key>
+	</schema>
+</schemalist>

@@ -1,0 +1,226 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2025-05-26 12:58+0200\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "ai-assistant"
+msgstr "AI Assistant"
+
+msgid "openwebui"
+msgstr "Open WebUI"
+
+msgid "chatgpt"
+msgstr "OpenAI ChatGPT"
+
+msgid "gemini"
+msgstr "Google Gemini"
+
+msgid "grok"
+msgstr "xAI Grok"
+
+msgid "perplexity"
+msgstr "Perplexity"
+
+msgid "huggingface"
+msgstr "HuggingFace Chat"
+#: src/panelMenu.js:36
+msgid "Hide"
+msgstr ""
+
+#: src/panelMenu.js:45
+msgid "Show"
+msgstr ""
+
+#: src/panelMenu.js:61
+msgid "Start"
+msgstr ""
+
+#: src/panelMenu.js:67
+msgid "Reset"
+msgstr ""
+
+#: src/panelMenu.js:76
+msgid "Quit"
+msgstr ""
+
+#: src/prefs.js:94 src/prefs.js:364
+msgid "AI Assistant"
+msgstr ""
+
+#: src/prefs.js:96
+msgid "You can change the assistant you would like to integrate"
+msgstr ""
+
+#: src/prefs.js:109
+msgid "Assistant"
+msgstr ""
+
+#: src/prefs.js:110
+msgid "The assistant to be used in the panel"
+msgstr ""
+
+#: src/prefs.js:117
+msgid "Assistant URI"
+msgstr ""
+
+#: src/prefs.js:118
+msgid "URI for the assistant service"
+msgstr ""
+
+#: src/prefs.js:126
+msgid "Assistant branding"
+msgstr ""
+
+#: src/prefs.js:127
+msgid "Use the official assistant branding"
+msgstr ""
+
+#: src/prefs.js:160
+msgid "Settings"
+msgstr ""
+
+#: src/prefs.js:162
+msgid "You can change some default behavior and integrations"
+msgstr ""
+
+#: src/prefs.js:169
+msgid "Hotkey"
+msgstr ""
+
+#: src/prefs.js:170
+msgid "Enable hotkey to open the assistant view"
+msgstr ""
+
+#: src/prefs.js:178
+msgid "Key combination"
+msgstr ""
+
+#: src/prefs.js:179
+msgid "Key combination to toggle the shortcuts overview"
+msgstr ""
+
+#: src/prefs.js:188
+msgid "Hotkey can be changed if Super + Alt L is already used"
+msgstr ""
+
+#: src/prefs.js:191
+msgid "Select a hotkey"
+msgstr ""
+
+#: src/prefs.js:204
+msgid "New hotkey"
+msgstr ""
+
+#: src/prefs.js:243
+msgid "Auto start"
+msgstr ""
+
+#: src/prefs.js:244
+msgid "Start the assistant view automatically"
+msgstr ""
+
+#: src/prefs.js:252
+msgid "Window menu"
+msgstr ""
+
+#: src/prefs.js:253
+msgid "Show the assistant prompts in the window context menus"
+msgstr ""
+
+#: src/prefs.js:262
+msgid "MCP"
+msgstr ""
+
+#: src/prefs.js:264
+msgid "You can enable a MCP server to control your shell (Experimental)"
+msgstr ""
+
+#: src/prefs.js:271
+msgid "MCP server"
+msgstr ""
+
+#: src/prefs.js:272
+msgid "Enable local shell MCP server"
+msgstr ""
+
+#: src/prefs.js:280
+msgid "MCP server port"
+msgstr ""
+
+#: src/prefs.js:281
+msgid "Port to run the MCP server on"
+msgstr ""
+
+#: src/prefs.js:312
+msgid "Prompts"
+msgstr ""
+
+#: src/prefs.js:314
+msgid ""
+"You can change the default prompts added to the clipboard and selected text"
+msgstr ""
+
+#: src/prefs.js:321
+msgid "Popup assistant"
+msgstr ""
+
+#: src/prefs.js:323
+msgid ""
+"Show assistant on prompt, leaving it hidden is useful when enabling reading "
+"the responses outloud"
+msgstr ""
+
+#: src/prefs.js:332
+msgid "Explanation prompt"
+msgstr ""
+
+#: src/prefs.js:333
+msgid "Explanation prompt used to prefix the applicable menu item"
+msgstr ""
+
+#: src/prefs.js:341
+msgid "Summarization prompt"
+msgstr ""
+
+#: src/prefs.js:342
+msgid "Summarization prompt used to prefix the applicable menu item"
+msgstr ""
+
+#: src/prefs.js:350
+msgid "Translation prompt"
+msgstr ""
+
+#: src/prefs.js:351
+msgid "Translation prompt used to prefix the applicable menu item"
+msgstr ""
+
+#: src/prefs.js:370
+msgid "copyright"
+msgstr ""
+
+#: src/prompt.js:27
+msgid "Explain..."
+msgstr ""
+
+#: src/prompt.js:35
+msgid "Summarize..."
+msgstr ""
+
+#: src/prompt.js:43
+msgid "Translate..."
+msgstr ""
+
+#: src/prompt.js:51
+msgid "Paste"
+msgstr ""
+
+#: src/prompt.js:79
+msgid "Screenshot..."
+msgstr ""
+
+#: src/prompt.js:84
+msgid "Selection..."
+msgstr ""

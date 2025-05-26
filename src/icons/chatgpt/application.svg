@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 530 530">
+	<ellipse  transform="translate(24,24)" style="opacity:0.5; fill: #74aa9c;" cx="250" cy="250" rx="250" ry="250"/>
+	<g transform="translate(15,15)">
+		<ellipse style="fill: #74aa9c;" cx="250" cy="250" rx="250" ry="250"/>
+		<g id="a">
+			<path style="paint-order: fill; fill: none; stroke-width: 24px; stroke: #ffffff;" d="M 142.252 235.047 L 141.317 158.276 C 141.317 158.276 140.417 125.17 156.809 104.463 C 182.754 71.688 223.806 62.373 259.214 80.832 C 278.49 90.881 281.376 103.389 281.376 103.389 L 195.86 152.538"/>
+			<path style="fill: none; stroke-width: 20px; stroke: #ffffff;" d="M 231.094 132.699 C 231.094 132.699 193.312 149.622 194.69 151.936 L 194.735 266.99 L 140.239 235.633 C 139.392 235.584 141.847 206.078 141.847 206.078"/>
+		</g>
+		<use xlink:href="#a" transform="rotate(60 250 250)"/>
+		<use xlink:href="#a" transform="rotate(120 250 250)"/>
+		<use xlink:href="#a" transform="rotate(180 250 250)"/>
+		<use xlink:href="#a" transform="rotate(240 250 250)"/>
+		<use xlink:href="#a" transform="rotate(300 250 250)"/>
+	</g>
+</svg>
