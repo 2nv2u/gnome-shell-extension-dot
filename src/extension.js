@@ -71,9 +71,10 @@ export default class AIAssistantPanelExtension extends Extension {
     disable() {
         Main.wm._windowMenuManager = DEFAULT_WINDOW_MENU_MANAGER;
         Main.wm.removeKeybinding("assistant-shortcut");
+        this._settingTimer.cancel();
         this.assistant.destroy();
-        this.panel.destroy();
         this.assistant = null;
+        this.panel.destroy();
         this.panel = null;
         this.settings = null;
     }
