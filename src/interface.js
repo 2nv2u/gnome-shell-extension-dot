@@ -20,9 +20,7 @@ export const DBUS_INTERFACE = `
     <method name="quit"/>
     <method name="reset"/>
     <method name="initialize">
-        <arg type="s" direction="in" name="assistant"/>
-        <arg type="s" direction="in" name="title"/>
-        <arg type="s" direction="in" name="uri"/>
+        <arg type="s" direction="in" name="config"/>
     </method>
     <method name="ask">
         <arg type="ay" direction="in" name="input"/>
@@ -71,8 +69,8 @@ export class ApplicationService extends DBus.ApplicationService {
         return this._active;
     }
 
-    initialize(assistant, title, uri) {
-        this.application.initialize(assistant, title, uri);
+    initialize(config) {
+        this.application.initialize(config);
     }
 
     quit() {

@@ -121,6 +121,45 @@ export default class AIAssistantPanelExtensionPreferences extends ExtensionPrefe
             this.settings
         );
 
+        // Assistant API key entry
+        const apiKeyEntry = addEntry(
+            _("Assistant API key"),
+            _("API key used the assistant service"),
+            assistantGroup,
+            "assistant-api-key",
+            this.settings
+        );
+
+        // <key name="assistant-api" type="b">
+        // 	<default>false</default>
+        // 	<summary>API mode</summary>
+        // 	<description>Use API calls to assistant instead of clipboard on prompts</description>
+        // </key>
+        // <key name="assistant-api-key" type="s">
+        // 	<default>""</default>
+        // 	<summary>API key</summary>
+        // 	<description>API key used to authenticate to the assistant API</description>
+        // </key>
+
+        // const apiKeyEntry = new Adw.EntryRow({
+        //     title: _("api-key-title"),
+        //     tooltip_text: _("api-key-tooltip"),
+        //     show_apply_button: true,
+        // });
+        // settings.bind(
+        //     "auto-config",
+        //     apiKeyEntry,
+        //     "visible",
+        //     Gio.SettingsBindFlags.INVERT_BOOLEAN
+        // );
+        // settings.bind(
+        //     "api-key",
+        //     apiKeyEntry,
+        //     "text",
+        //     Gio.SettingsBindFlags.DEFAULT
+        // );
+        // autoGroup.add(apiKeyEntry);
+
         // Assistant branding switch
         const typeBranding = addSwitch(
             _("Assistant branding"),
@@ -256,56 +295,70 @@ export default class AIAssistantPanelExtensionPreferences extends ExtensionPrefe
             this.settings
         );
 
-        // TODO: Write MCP server implementation first
-        // // MCP group
-        // const mcpGroup = new Adw.PreferencesGroup({
-        //     title: _("MCP"),
-        //     description: _(
-        //         "You can enable a MCP server to control your shell (Experimental)"
-        //     ),
-        // });
-        // page.add(mcpGroup);
+        // MCP group
+        const mcpGroup = new Adw.PreferencesGroup({
+            title: _("MCP"),
+            description: _(
+                "You can enable a MCP server to control your shell (Experimental)"
+            ),
+        });
+        page.add(mcpGroup);
 
-        // // MCP server switch
-        // const mcpServerSwitch = addSwitch(
-        //     _("MCP server"),
-        //     _("Enable local shell MCP server"),
-        //     mcpGroup,
-        //     "mcp-server",
-        //     this.settings
-        // );
+        // MCP server switch
+        const mcpServerSwitch = addSwitch(
+            _("MCP server"),
+            _("Enable local shell MCP server"),
+            mcpGroup,
+            "mcp-server",
+            this.settings
+        );
 
-        // // MCP server port entry
-        // const mcpServerPortEntry = new Adw.ActionRow({
-        //     title: _("MCP server port"),
-        //     subtitle: _("Port to run the MCP server on"),
-        // });
-        // const mcpServerPortInput = new Gtk.SpinButton({
-        //     valign: Gtk.Align.CENTER,
-        //     orientation: Gtk.Orientation.HORIZONTAL,
-        //     numeric: true,
-        //     adjustment: new Gtk.Adjustment({
-        //         lower: 1024,
-        //         upper: 49151,
-        //         step_increment: 1,
-        //         value: this.settings.get_int("mcp-server-port"),
-        //     }),
-        // });
-        // this.settings.bind(
-        //     "mcp-server-port",
-        //     mcpServerPortInput,
-        //     "value",
-        //     Gio.SettingsBindFlags.DEFAULT
-        // );
-        // mcpServerPortEntry.add_suffix(mcpServerPortInput);
-        // mcpServerPortEntry.activatable_widget = mcpServerPortInput;
-        // mcpGroup.add(mcpServerPortEntry);
-        // this.settings.bind(
-        //     "mcp-server",
-        //     mcpServerPortEntry,
-        //     "visible",
-        //     Gio.SettingsBindFlags.DEFAULT
-        // );
+        // MCP server port entry
+        const mcpServerPortEntry = new Adw.ActionRow({
+            title: _("MCP server port"),
+            subtitle: _("Port to run the MCP server on"),
+        });
+        const mcpServerPortInput = new Gtk.SpinButton({
+            valign: Gtk.Align.CENTER,
+            orientation: Gtk.Orientation.HORIZONTAL,
+            numeric: true,
+            adjustment: new Gtk.Adjustment({
+                lower: 1024,
+                upper: 49151,
+                step_increment: 1,
+                value: this.settings.get_int("mcp-server-port"),
+            }),
+        });
+        mcpServerPortEntry.add_suffix(mcpServerPortInput);
+        mcpServerPortEntry.activatable_widget = mcpServerPortInput;
+        mcpGroup.add(mcpServerPortEntry);
+        this.settings.bind(
+            "mcp-server-port",
+            mcpServerPortInput,
+            "value",
+            Gio.SettingsBindFlags.DEFAULT
+        );
+        this.settings.bind(
+            "mcp-server",
+            mcpServerPortEntry,
+            "visible",
+            Gio.SettingsBindFlags.DEFAULT
+        );
+
+        // MCP server key entry
+        const mcpServerAPIKeyEntry = addEntry(
+            _("MCP server API key"),
+            _("API key to authorize access to the MCP server"),
+            mcpGroup,
+            "mcp-server-key",
+            this.settings
+        );
+        this.settings.bind(
+            "mcp-server",
+            mcpServerAPIKeyEntry,
+            "visible",
+            Gio.SettingsBindFlags.DEFAULT
+        );
 
         // Prompt group
         const promptGroup = new Adw.PreferencesGroup({

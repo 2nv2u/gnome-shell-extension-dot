@@ -32,6 +32,11 @@
 			<summary>MCP server port</summary>
 			<description>Port to run the MCP server on</description>
 		</key>
+		<key name="mcp-server-key" type="s">
+			<default>""</default>
+			<summary>MCP server API key</summary>
+			<description>API key to authorize access to the MCP server</description>
+		</key>
 		<key name="window-menu" type="b">
 			<default>true</default>
 			<summary>Window menu</summary>
@@ -46,6 +51,16 @@
 			<default>"http://localhost:8080"</default>
 			<summary>Service URI &amp; port</summary>
 			<description>Service URI of the assistant</description>
+		</key>
+		<key name="assistant-api" type="b">
+			<default>false</default>
+			<summary>API mode</summary>
+			<description>Use API calls to assistant instead of clipboard on prompts</description>
+		</key>
+		<key name="assistant-api-key" type="s">
+			<default>""</default>
+			<summary>API key</summary>
+			<description>API key used to authenticate to the assistant API</description>
 		</key>
 		<key name="assistant-popup" type="b">
 			<default>false</default>

@@ -81,7 +81,20 @@ export class Assistant {
             console.debug(LOG_PREFIX, "initialize");
             this.starting = false;
             this.icon.setRunning(value);
-            if (value) this.dbus.proxy.initializeRemote(assistant, title, uri);
+            if (value) {
+                let config = {
+                    assistant: assistant,
+                    title: title,
+                    uri: uri,
+                };
+                if (this.settings.get_boolean("mcp-server")) {
+                    config["mcp"] = {
+                        port: this.settings.get_int("mcp-server-port"),
+                        key: this.settings.get_string("mcp-server-key"),
+                    };
+                }
+                this.dbus.proxy.initializeRemote(JSON.stringify(config));
+            }
         });
         // this.dbus.connect(
         //     DBus.Signal.NOTIFY_OWNER_APPEARED,

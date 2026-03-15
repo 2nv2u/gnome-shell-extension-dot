@@ -22,6 +22,7 @@ import {
     ApplicationService,
 } from "./interface.js";
 import * as DBus from "./dbus.js";
+import * as MCP from "./mcp.js";
 
 const LOG_PREFIX = "ai-assistant-application:";
 
@@ -86,13 +87,24 @@ export const AIAssistantApplication = GObject.registerClass(
             this.register(null);
         }
 
-        async initialize(assistant, title, uri) {
-            let module = await import(
-                "./assistant/" + assistant + "/application.js"
-            );
-            this.window.set_title(title);
-            this.webView.load_uri(uri);
-            this.assistant = new module.Assistant(this);
+        async initialize(config) {
+            try {
+                console.info(LOG_PREFIX, config);
+                config = JSON.parse(config);
+                let module = await import(
+                    "./assistant/" + config["assistant"] + "/application.js"
+                );
+                this.window.set_title(config["title"]);
+                this.webView.load_uri(config["uri"]);
+
+                console.info(LOG_PREFIX, "mcp" in config);
+                // if ("mcp" in config) {
+                //     this.server = new MCP.Server(config["mcp"]);
+                // }
+                this.assistant = new module.Assistant(this);
+            } catch (error) {
+                console.error(LOG_PREFIX, error);
+            }
         }
 
         reset() {
