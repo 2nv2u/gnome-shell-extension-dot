@@ -32,60 +32,60 @@ export const DBUS_INTERFACE = `
 
 // Signal constants
 export const ServiceSignal = {
-    CHANGED_DISPLAY: "changed::display",
-    CHANGED_RUNNING: "changed::running",
-    CHANGED_ACTIVE: "changed::active",
-    PRESENT: "present",
+  CHANGED_DISPLAY: "changed::display",
+  CHANGED_RUNNING: "changed::running",
+  CHANGED_ACTIVE: "changed::active",
+  PRESENT: "present",
 };
 
 export class ApplicationService extends DBus.ApplicationService {
-    set display(value) {
-        if (this._display === value) return;
-        this._display = value;
-        this._set_property_boolean("display", this.display);
-    }
+  set display(value) {
+    if (this._display === value) return;
+    this._display = value;
+    this._set_property_boolean("display", this.display);
+  }
 
-    get display() {
-        return this._display;
-    }
+  get display() {
+    return this._display;
+  }
 
-    set running(value) {
-        if (this._running === value) return;
-        this._running = value;
-        this._set_property_boolean("running", this.running);
-    }
+  set running(value) {
+    if (this._running === value) return;
+    this._running = value;
+    this._set_property_boolean("running", this.running);
+  }
 
-    get running() {
-        return this._running;
-    }
+  get running() {
+    return this._running;
+  }
 
-    set active(value) {
-        if (this._active === value) return;
-        this._active = value;
-        this._set_property_boolean("active", this.active);
-    }
+  set active(value) {
+    if (this._active === value) return;
+    this._active = value;
+    this._set_property_boolean("active", this.active);
+  }
 
-    get active() {
-        return this._active;
-    }
+  get active() {
+    return this._active;
+  }
 
-    initialize(config) {
-        this.application.initialize(config);
-    }
+  initialize(config) {
+    this.application.initialize(config);
+  }
 
-    quit() {
-        this.application.quit();
-    }
+  quit() {
+    this.application.quit();
+  }
 
-    reset() {
-        this.application.reset();
-    }
+  reset() {
+    this.application.reset();
+  }
 
-    ask(input, type, execute) {
-        this.application.assistant.ask(input, type, execute);
-    }
+  ask(input, type, execute) {
+    this.application.assistant.ask(input, type, execute);
+  }
 
-    emit_present() {
-        this._emit_bridge(ServiceSignal.PRESENT);
-    }
+  emit_present() {
+    this._emit_bridge(ServiceSignal.PRESENT);
+  }
 }

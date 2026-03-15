@@ -9,15 +9,15 @@ import Soup from "gi://Soup";
 
 // AIAssistant MCP server
 export class Server {
-    constructor(config) {
-        config["host"] = "localhost";
-        this._http = new Soup.Server();
+  constructor(config) {
+    config["host"] = "localhost";
+    this._http = new Soup.Server();
 
-        this._http.add_handler("/", (request, response) => {
-            console.log(request);
-            console.log(response);
-        });
-        // Start the server
-        this._http.listen_all(config["port"], null);
-    }
+    this._http.add_handler("/", (request, response) => {
+      console.log(request);
+      console.log(response);
+    });
+    // Start the server
+    this._http.listen_all(config["port"], null);
+  }
 }
