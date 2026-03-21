@@ -11,11 +11,11 @@
 import { Assistant as BaseAssistant } from "../extension.js";
 
 export class Assistant extends BaseAssistant {
-    constructor(extension) {
-        super(
-            extension,
-            "openwebui",
-            extension.settings.get_string("assistant-uri")
-        );
-    }
+  constructor(extension) {
+    super(
+      extension,
+      "openwebui",
+      extension.settings.get_string("assistant-uri"),
+    );
+  }
 }

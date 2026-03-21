@@ -44,7 +44,6 @@ export const AIAssistantApplication = GObject.registerClass(
         this.dbus.connect(ServiceSignal.CHANGED_DISPLAY, (service, value) => {
           if (value) {
             this.window.present();
-            // this.dbus.emit_present();
           } else {
             this.window.hide();
           }

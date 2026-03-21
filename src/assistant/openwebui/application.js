@@ -11,24 +11,22 @@
 import { WebviewAssistant } from "../application.js";
 
 export class Assistant extends WebviewAssistant {
-    _script(script, input, type, execute) {
-        script.push(
-            "document.getElementById('sidebar-new-chat-button').click();"
-        );
-        script.push(
-            "var pasteEvent = new ClipboardEvent('paste', {clipboardData:new DataTransfer()});"
-        );
-        script.push(
-            "pasteEvent.clipboardData.setData('" + type + "'," + input + ");"
-        );
-        script.push(
-            "document.getElementById('chat-input-container').getElementsByClassName('tiptap')[0].dispatchEvent(pasteEvent);"
-        );
-        if (execute) {
-            script.push(
-                "setTimeout(()=>{document.getElementById('send-message-button').click();},100);"
-            );
-        }
-        return script;
+  _script(script, input, type, execute) {
+    script.push("document.getElementById('sidebar-new-chat-button').click();");
+    script.push(
+      "var pasteEvent = new ClipboardEvent('paste', {clipboardData:new DataTransfer()});",
+    );
+    script.push(
+      "pasteEvent.clipboardData.setData('" + type + "'," + input + ");",
+    );
+    script.push(
+      "document.getElementById('chat-input-container').getElementsByClassName('tiptap')[0].dispatchEvent(pasteEvent);",
+    );
+    if (execute) {
+      script.push(
+        "setTimeout(()=>{document.getElementById('send-message-button').click();},100);",
+      );
     }
+    return script;
+  }
 }

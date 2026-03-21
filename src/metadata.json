@@ -1,10 +1,10 @@
 {
   "description": "Artificial intelligence LLM chat integration and MCP server exposing the shell environment",
   "name": "AI Assistant",
-  "shell-version": ["48", "49", "50"],
+  "shell-version": ["49", "50"],
   "url": "https://github.com/2nv2u/gnome-shell-extension-ai-assistant",
   "uuid": "ai-assistant@gnome.2nv2u.com",
   "gettext-domain": "ai-assistant@gnome.2nv2u.com",
   "settings-schema": "org.gnome.shell.extensions.ai-assistant",
-  "version": 1
+  "version": 2
 }

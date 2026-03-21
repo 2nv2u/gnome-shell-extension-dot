@@ -68,12 +68,12 @@ export class PromptController {
     }
 
     // TODO: WebKit GJS image paste bug makes it not possible to paste images, find another solution
-    // this.screenMenu = new PromptMenuItem(
-    //     _("Screenshot..."),
-    //     this._ask_screen.bind(this),
-    //     ornament
-    // );
-    // this.menu.addMenuItem(this.screenMenu);
+    this.screenMenu = new PromptMenuItem(
+      _("Screenshot..."),
+      this._ask_screen.bind(this),
+      ornament,
+    );
+    this.menu.addMenuItem(this.screenMenu);
 
     this.selectionMenu = new PromptMenuItem(
       _("Selection..."),
@@ -92,10 +92,10 @@ export class PromptController {
           this.selectionMenu.menu.open(false);
         } else if (this.assistant.running) {
           this.selectionMenu.reactive = false;
-          // this.screenMenu.reactive = true;
-          // this.screenMenu.menu.open(false);
+          this.screenMenu.reactive = true;
+          this.screenMenu.menu.open(false);
         } else {
-          // this.screenMenu.reactive = false;
+          this.screenMenu.reactive = false;
           this.selectionMenu.reactive = false;
         }
       }
