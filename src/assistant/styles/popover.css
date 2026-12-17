@@ -1,0 +1,54 @@
+/* =============================================================================================================
+	Dot
+===============================================================================================================
+	Copyright (c) 2026, 2nv2u <info@2nv2u.com>
+	This work is distributed under GPLv3, see LICENSE for more information.
+============================================================================================================= */
+
+/* The popover's fixed width and its floor on height: the width is pinned by
+   this floor meeting the widget's max_content_width cap (340), GTK's CSS knows
+   no max-*. */
+.status-scroll {
+  min-width: 340px;
+  min-height: 280px;
+}
+
+/* The popover's pinned first row, outside the scrolled window so a long server
+   list cannot scroll it away; bold, because the group titles under it are. */
+.status-header {
+  font-weight: bold;
+}
+
+/* The corner: the gear is the round disc a settings button is, the one system
+   in styles/discs.css; the reset disc beside it carries the destructive face
+   the act is. */
+
+/* The tool rows inside a source: the theme floors every row's header box at
+   50px and gives its title room of its own, so the floor and the margins are
+   taken off here, and the row keeps a 6px breathing room of its own. The
+   verdict buttons' look is styles/verdict.css, the one over both surfaces.
+   */
+.status-tool {
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+.status-tool > box.header {
+  min-height: 0;
+}
+
+.status-tool > box.header > box.title {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+/* The staged tool's conceal icon, drawn barely visible so the many stay quiet —
+   the lifted one is revealed at full strength. */
+.status-concealed {
+  opacity: 0.15;
+}
+
+/* The state label on each engine/server row. */
+.status-badge {
+  font-size: 0.85em;
+}

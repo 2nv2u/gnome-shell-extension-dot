@@ -1,0 +1,121 @@
+/* =============================================================================================================
+	Dot
+===============================================================================================================
+	Copyright (c) 2026, 2nv2u <info@2nv2u.com>
+	This work is distributed under GPLv3, see LICENSE for more information.
+============================================================================================================= */
+
+/* Bubbles: more room between them and around the text inside. */
+.chat-bubble {
+  margin: 12px;
+  padding: 16px 20px;
+  border-radius: 20px;
+}
+
+/* The exchange's time, under the card; its negative top rides into
+   the bubble's margin so the card's room does not decide the gap. */
+.chat-bubble-time {
+  margin: -8px 16px 0;
+  font-size: 0.8em;
+}
+
+/* Assistant bubbles: neutral card. */
+.chat-bubble.assistant {
+  background-color: @card_bg_color;
+  color: @card_fg_color;
+}
+
+/* User bubbles: accent. */
+.chat-bubble.user {
+  background-color: @accent_bg_color;
+  color: @accent_fg_color;
+}
+
+/* The chat's copy of a capture (chat/thumb.js); the class is on the box, because the
+   box holds the overflow clip, a GtkPicture cannot clip itself. */
+.chat-thumb {
+  border-radius: 8px;
+}
+
+/* A bubble carrying a capture: the picture flush across the card's top, the words
+   under it carrying the padding, also the gap, as a box has no CSS spacing. */
+.chat-bubble-image {
+  padding: 0;
+}
+
+/* The card is the frame, not a fill. Both role classes are answered here: one class
+   is less specific than `.chat-bubble.user` and would lose to it. */
+.chat-bubble.chat-bubble-image,
+.chat-bubble.chat-bubble-image.user,
+.chat-bubble.chat-bubble-image.assistant {
+  background-color: transparent;
+}
+
+/* The words carry the colour, as the box under the copy's, and no radius of their own: the
+   card's clip already rounds their bottom corners. */
+.chat-bubble-image.user .chat-bubble-text {
+  background-color: @accent_bg_color;
+  color: @accent_fg_color;
+}
+
+.chat-bubble-image.assistant .chat-bubble-text {
+  background-color: @card_bg_color;
+  color: @card_fg_color;
+}
+
+/* Inside a bubble the card is the clip, so the copy carries no radius: two arcs at one
+   corner leave a hairline of card between them. */
+.chat-bubble-image .chat-thumb {
+  border-radius: 0;
+}
+
+.chat-bubble-image .chat-bubble-text {
+  padding: 16px 20px;
+}
+
+/* An answer's markdown table (window/chat/table.js); its margin is the room above
+   and below, a box has no spacing property. */
+.chat-table-scroll {
+  margin: 8px 0;
+}
+
+/* The header row is bold rather than boxed in pipes: that is how the desktop marks a
+   table's head. */
+.chat-table-head {
+  font-weight: bold;
+}
+
+/* The rule under the header spans every column, so it reads as the table's edge
+   rather than as a line under each cell. */
+.chat-table-rule {
+  margin: 2px 0;
+}
+
+/* The discs beside the card, on its reading side (`ChatStream._bubbleRow`): they
+   keep their space whether drawn or not. */
+.bubble-actions {
+  /* The room the discs keep from the pane's edge, on the outward side. */
+  margin: 8px 8px 0 0;
+}
+
+/* A user bubble's discs sit at the reading start, so that room is on the other hand. */
+.chat-bubble-row.user .bubble-actions {
+  margin: 8px 0 0 8px;
+}
+
+/* The discs' own extents are the disc system's, styles/discs.css. */
+
+/* The conversation's room. The bottom is re-published as the bar's measured height
+   minus the band, so the fade ends the answer at the field. */
+.chat-stream {
+  margin: 18px 24px;
+}
+
+.chat-pane {
+  padding-bottom: 30px;
+}
+
+/* The jump disc over the stream (splitLayout.js): its seat is the disc system's,
+   styles/discs.css, and its bottom room is re-published as the bar measures it,
+   a stylesheet margin, never a widget one, counted twice on an overlay child.
+   */

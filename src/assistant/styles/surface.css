@@ -1,0 +1,126 @@
+/* =============================================================================================================
+	Dot
+===============================================================================================================
+	Copyright (c) 2026, 2nv2u <info@2nv2u.com>
+	This work is distributed under GPLv3, see LICENSE for more information.
+============================================================================================================= */
+
+/* The band holding a chat's A2UI surfaces (window/surface/section.js); its room is this
+   margin and its floor/ceiling are measured in code. */
+.surface-section {
+  margin: 12px 16px 0;
+}
+
+/* The surface tab strip (window/surface/section.js): one tab per standing surface, a
+   single surface earns one too, drawn whenever a surface stands, the pane below folding
+   away on the chat's closed verdict. The strip scrolls sideways once more tabs stand than
+   fit, each tab keeping its natural width so the title stays readable. */
+.surface-tabs-scroll {
+  margin-bottom: 6px;
+}
+
+/* The tab itself: a flat seat for the surface's name, compact like the file manager's
+   tabs. A tab that is not the open one looks like any other unopened tab, plain, no
+   dimming, and only the open one carries the selected seat below. */
+.surface-tab-button {
+  padding: 4px 8px;
+}
+
+/* The title's weight, pinned normal: the strip's words read at the body's weight
+   whatever a theme asks of a button's label. */
+.surface-tab-button label {
+  font-weight: normal;
+}
+
+/* The open tab: the selected seat of the strip, a tint of its own, so the surface in
+   front reads as the one drawn. */
+.surface-tabs button.surface-tab-active {
+  background-color: alpha(currentcolor, 0.12);
+}
+
+/* The divider between two tabs: a thin vertical line seating the neighbours apart,
+   the strip's own separator, and the room on each side of it, so the tabs read
+   seated apart rather than a run of words. It folds away while the pointer is on a
+   neighbouring tab, so the close and pop-out read clean; the room stays.
+   */
+.surface-tab-divider {
+  background-color: alpha(currentcolor, 0.15);
+  min-width: 1px;
+  margin: 6px 4px;
+  transition: opacity 150ms ease-in-out;
+}
+
+/* The divider beside the open tab: no line, the seat is the distinction, but the room
+   stays, so the open seat keeps the same breathing room as every other tab, the same
+   room the hover fold keeps. */
+.surface-tab-divider-blank {
+  background-color: transparent;
+}
+
+/* The divider folded away on a neighbour's hover, opacity, not visibility, so the
+   strip keeps its width and does not reflow under the pointer. */
+.surface-tab-divider-off {
+  opacity: 0;
+}
+
+/* The tab's close button: hidden until the pointer is on the tab, the same
+   opacity ladder the sidebar's dots ride, the order is load-bearing
+Circular like the window's own close button; it keeps the
+   outer seat where the window's controls are, the inset set in code on that side.
+   */
+.surface-tab-close {
+  min-width: 24px;
+  min-height: 24px;
+  padding: 0;
+  border-radius: 12px;
+  opacity: 0;
+}
+
+/* The hover the buttons ride is the cell's own class, set by its motion controller,
+   not CSS :hover, so it stands while the pointer is anywhere on the tab, over the
+   overlay buttons included (gtkeventcontrollermotion.c keeps contains_pointer there);
+   the button's own :hover then lights it fully. */
+.surface-tab-hovered .surface-tab-close,
+.surface-tab-hovered .surface-tab-pop {
+  opacity: 0.65;
+}
+
+.surface-tab-close:hover,
+.surface-tab-pop:hover {
+  opacity: 1;
+}
+
+/* The tab's window button: the same hover ladder, seated beside the close on the
+   close's side, the pop-out following it. It pops the surface into a window of
+   its own, closing which returns it as a tab (window/surface/window.js). */
+.surface-tab-pop {
+  min-width: 24px;
+  min-height: 24px;
+  padding: 0;
+  border-radius: 12px;
+  opacity: 0;
+}
+
+/* The band's drag edge (window/surface/section.js): a thin strip under the surface that
+   moves the split between the floor and the ceiling, the cursor is the
+   desktop's own split's ("row-resize", the name gtkpaned.c gives its handle),
+   and the strip stays quiet until the pointer arrives, the band's own ladder. */
+.surface-resize {
+  min-height: 8px;
+}
+
+.surface-resize:hover {
+  background-color: alpha(currentcolor, 0.08);
+}
+
+/* The surface pane, the surface area in the band and the popped-out window's content,
+   keeps this much room around the surface, so a surface is not flush against the pane it is
+   drawn in (window/surface/section.js, window/surface/window.js). The room rides the scroll's
+   content as a padded wrapper, not the scroll itself, so the band's drag keeps
+   measuring the content's own height. */
+.surface-pane {
+  padding: 12px;
+}
+
+/* The widgets' own rules (`.a2ui-card`, `.a2ui-chips`) live in a2ui/a2ui.css,
+   loaded by a2ui/style.js, the band's frame stops here. */

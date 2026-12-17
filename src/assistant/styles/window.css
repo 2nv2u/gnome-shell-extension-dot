@@ -1,0 +1,88 @@
+/* =============================================================================================================
+	Dot
+===============================================================================================================
+	Copyright (c) 2026, 2nv2u <info@2nv2u.com>
+	This work is distributed under GPLv3, see LICENSE for more information.
+============================================================================================================= */
+
+/* GTK CSS has no `body`, so window classes go on the window node; `overlay.input`
+   needs its class, bare `overlay` also matches the stream's jump disc. */
+
+/* The drop-down toggle: the disc rides the **icon** node, where Adwaita draws it;
+   no `:checked` rule, a window control has no checked state. */
+.dropdown-toggle {
+  min-width: 24px;
+  min-height: 24px;
+  padding: 4px;
+  border-width: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.dropdown-toggle > image {
+  background-color: alpha(currentColor, 0.1);
+  border-radius: 100%;
+  padding: 4px;
+}
+
+.dropdown-toggle:hover > image {
+  background-color: alpha(currentColor, 0.15);
+}
+
+.dropdown-toggle:active > image {
+  background-color: alpha(currentColor, 0.3);
+}
+
+/* Docked, the strip's top edge is flush with the panel, so the corners up there are square;
+   the theme rounds all four. */
+window.dropdown.csd {
+  border-radius: 0 0 36px 36px;
+}
+
+/* The see-through window: the surfaces the window paints itself go translucent,
+   everything the user reads keeps its own background. */
+window.transparent {
+  background-color: alpha(@window_bg_color, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+window.transparent toolbarview,
+window.transparent headerbar,
+window.transparent .top-bar,
+window.transparent .bottom-bar {
+  background-color: transparent;
+}
+window.transparent .sidebar-pane {
+  background-color: alpha(@sidebar_bg_color, 0.6);
+}
+
+/* The permission dialog's answers are content-area widgets, as wide as the dialog:
+   its response area stacks short responses only by measurement. */
+window.messagedialog.no-responses .response-area {
+  padding: 0;
+  border-spacing: 0;
+}
+
+.permission-answers {
+  margin-top: 6px;
+  margin-bottom: 15px;
+}
+
+.permission-answers > button {
+  min-height: 24px;
+  padding: 10px 20px;
+  border-radius: 12px;
+}
+
+/* The stepper's arrows, under the answers, seated at the row's ends, wear a
+   little room of their own so the pointer finds the glyph-and-word. */
+.permission-step {
+  padding: 8px 16px;
+}
+
+/* The nav row ends the content, so it carries the bottom room the answers'
+   margin gave while they were the last row: a row at the content's edge wears
+   none and reads as glued to the dialog's bottom. */
+.permission-nav {
+  margin-bottom: 15px;
+}

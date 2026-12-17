@@ -1,0 +1,100 @@
+/* =============================================================================================================
+	Dot
+===============================================================================================================
+	Copyright (c) 2026, 2nv2u <info@2nv2u.com>
+	This work is distributed under GPLv3, see LICENSE for more information.
+============================================================================================================= */
+
+/* Reasoning text (inside the turn's note row): display-only, so a little dim. */
+.chat-note-text {
+  opacity: 0.75;
+}
+
+/* A tool call marked inside that reasoning: it opens the same page its circle in the head
+   opens, so it carries no button chrome of its own. */
+.chat-note-marker,
+.chat-note-marker:hover,
+.chat-note-marker:checked {
+  margin: 2px 0;
+  padding: 2px 4px;
+  opacity: 0.75;
+  background-color: transparent;
+  background-image: none;
+  border-width: 0;
+  box-shadow: none;
+}
+
+/* A failed call tints its marker the way it tints its circle. */
+.chat-note-marker.fail {
+  color: @error_color;
+}
+
+.chat-note-marker-name {
+  font-family: monospace;
+  font-size: 0.85em;
+}
+
+/* The note row's room is a **widget** margin (`NOTE_MARGIN`), not a CSS one: a CSS
+   margin hides from `measure`; the fallback would pack wide. */
+
+/* The thought line: arrow, spinner, word, and no button chrome, because the card
+   underneath is what shows it is open. */
+.chat-notes-title,
+.chat-notes-title:hover,
+.chat-notes-title:checked {
+  padding: 2px 6px;
+  font-size: 0.9em;
+  opacity: 0.85;
+  background-color: transparent;
+  background-image: none;
+  border-width: 0;
+  box-shadow: none;
+}
+
+/* The tool circles: the same 32px disc as a bubble's corner controls; the 14px glyph
+   stays, the discs line up, the icons do not grow. */
+.chat-dot {
+  min-width: 32px;
+  min-height: 32px;
+  padding: 0;
+  border-width: 0;
+  border-style: none;
+  border-radius: 16px;
+  background-color: @card_bg_color;
+  background-image: none;
+  box-shadow: none;
+  color: @card_fg_color;
+}
+
+/* The loader inside a circle is the size of the icon it stands in for. */
+.chat-dot spinner {
+  min-width: 14px;
+  min-height: 14px;
+}
+
+.chat-dot:checked {
+  background-color: @accent_bg_color;
+}
+
+.chat-dot.fail {
+  color: @error_color;
+}
+
+/* What an opened note reveals: the reasoning text, or one tool call's name,
+   arguments and result. */
+.chat-notes-body {
+  margin: 6px 0 0 4px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  background-color: alpha(currentcolor, 0.05);
+}
+
+.chat-note-tool-name {
+  font-size: 0.9em;
+  font-weight: bold;
+}
+
+.chat-note-mono {
+  font-family: monospace;
+  font-size: 0.85em;
+}

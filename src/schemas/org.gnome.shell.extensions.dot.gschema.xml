@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="gnome-shell-extensions">
+	<schema id="org.gnome.shell.extensions.dot"
+		path="/org/gnome/shell/extensions/dot/">
+		<key name="use-shortcut" type="b">
+			<default>true</default>
+			<summary>Hotkey</summary>
+			<description>Enable hotkey to open the assistant view</description>
+		</key>
+		<key name="assistant-shortcut" type="as">
+			<default><![CDATA[['<Super>Alt_L']]]></default>
+			<summary>Key combination</summary>
+			<description>Key combination to toggle the shortcuts overview</description>
+		</key>
+		<key name="auto-start" type="b">
+			<default>true</default>
+			<summary>Auto start</summary>
+			<description>Start the assistant view automatically</description>
+		</key>
+		<key name="dropdown-mode" type="b">
+			<!-- The strip is the shape the assistant is meant to have on the desktop,
+			     so it is the starting point; a plain window is one switch away. -->
+			<default>true</default>
+			<summary>Drop-down mode</summary>
+			<description>Open the assistant as a drop-down strip docked at the top of the screen</description>
+		</key>
+		<key name="dropdown-height" type="i">
+			<range min="10" max="100"/>
+			<default>75</default>
+			<summary>Drop-down height</summary>
+			<description>Percent of the screen a docked strip grows to when its window has a conversation or the chat list in front of it; the landing page always takes the minimum, and a strip the user dragged is left at the size they gave it</description>
+		</key>
+		<key name="window-transparent" type="b">
+			<default>false</default>
+			<summary>Transparent background</summary>
+			<description>Let the desktop show through the assistant window; the bubbles, the entry and the cards keep their own background so the text stays readable</description>
+		</key>
+		<key name="idle-timeout" type="i">
+			<range min="0" max="1440"/>
+			<default>15</default>
+			<summary>Idle timeout</summary>
+			<description>Minutes the assistant may be left alone before its session goes idle: no conversation in progress, so opening it starts a new one and the panel icon changes. 0 never goes idle</description>
+		</key>
+		<key name="tools-gnome" type="b">
+			<default>true</default>
+			<summary>GNOME tools</summary>
+			<description>Offer the desktop-control tool family; also decides whether the shell exports its window, workspace, monitor, screenshot and notification service</description>
+		</key>
+		<key name="tools-system" type="b">
+			<default>true</default>
+			<summary>System tools</summary>
+			<description>Offer the machine's own tool family: state, storage, devices, services, the journal, updates and processes</description>
+		</key>
+		<key name="tools-assistant" type="b">
+			<default>true</default>
+			<summary>Assistant tools</summary>
+			<description>Offer the assistant's own tool family: showing itself, the chats, asking the user</description>
+		</key>
+		<key name="tools-surface" type="b">
+			<default>true</default>
+			<summary>Surfaces tools</summary>
+			<description>Offer the tool family that draws the chat's surfaces, the A2UI cards and widgets above the conversation. Off takes surface_set out of the model's table and the band its only source</description>
+		</key>
+		<key name="tools-workspace" type="b">
+			<default>false</default>
+			<summary>Workspace tools</summary>
+			<description>Offer the file tool family that reads and writes this chat's own workspace folder. Off by default: it is the one family that writes files</description>
+		</key>
+		<key name="workspace-link" type="b">
+			<default>false</default>
+			<summary>Link the workspace into the home folder</summary>
+			<description>Add a link in the home folder pointing at the workspace folder of the chat in front of the assistant. It moves with the chat, is removed when no chat is open, and its folder is read-only while the session is idle</description>
+		</key>
+		<key name="workspace-link-name" type="s">
+			<default>'Dot'</default>
+			<summary>Home folder link name</summary>
+			<description>The name that link carries inside the home folder</description>
+		</key>
+		<key name="engine-tts" type="s">
+			<default>""</default>
+			<summary>Text to speech engine</summary>
+			<description>Engine that speaks the answers: an installed implementation, or mock to disable speech</description>
+		</key>
+		<key name="engine-stt" type="s">
+			<default>""</default>
+			<summary>Speech to text engine</summary>
+			<description>Engine that transcribes the microphone: an installed implementation, or mock to disable dictation</description>
+		</key>
+		<key name="llm-models" type="s">
+			<default>""</default>
+			<summary>Available models</summary>
+			<description>JSON array of the models the assistant can talk to, in order: the first enabled row is what a new chat starts on. Per row: id sent to the endpoint, name shown, contextWindow as token budget, provider preset, apiBase only for a server of the user's own (hosted providers fix it in the preset), apiKey — never held here, the key lives in the keyring and rides the pushed config, engine naming the wire dialect (empty: the preset's, else OpenAI-shaped), reasoning the effort the model is asked to think with (empty: no parameter rides the request, the endpoint's own default decides), levels the efforts the model supports — the editor's ticks, unset until the user sets them, enabled switching it off without deleting it</description>
+		</key>
+		<key name="tts-voice" type="s">
+			<default>""</default>
+			<summary>Speech voice</summary>
+			<description>Voice the text to speech engine answers with</description>
+		</key>
+		<key name="mcp-port" type="i">
+			<range min="1" max="65535"/>
+			<default>8282</default>
+			<summary>Local MCP server port</summary>
+			<description>Port the assistant serves its /mcp endpoint on (127.0.0.1 only)</description>
+		</key>
+		<key name="mcp-key" type="s">
+			<default>""</default>
+			<summary>Local MCP server key</summary>
+			<description>Bearer key external MCP clients must send; empty lets any local client connect</description>
+		</key>
+		<key name="mcp-local-server" type="b">
+			<default>false</default>
+			<summary>Local MCP server</summary>
+			<description>Serve the assistant's tools to other MCP clients over the assistant's own MCP endpoint</description>
+		</key>
+		<key name="mcp-servers" type="s">
+			<default>"{}"</default>
+			<summary>External MCP servers</summary>
+			<description>JSON object of external MCP servers: name mapped to type, url and enabled (a row naming a command instead of a url is a stdio server, which the assistant does not connect to yet)</description>
+		</key>
+		<key name="tool-permissions" type="s">
+			<default>"{}"</default>
+			<summary>Tool permissions</summary>
+			<description>JSON object of tool name mapped to allow or deny; a tool with no entry in it asks before it runs</description>
+		</key>
+		<key name="tool-direct" type="s">
+			<default>"{}"</default>
+			<summary>Tools offered directly</summary>
+			<description>JSON object of tool name mapped to true when the model is handed that tool as a definition of its own instead of only through its source's list action, and to false when a tool whose definition offers itself that way is to be kept inside the source; a tool with no entry follows its own definition</description>
+		</key>
+		<key name="ambient-enabled" type="b">
+			<default>false</default>
+			<summary>Scheduled questions</summary>
+			<description>Ask the assistant a question you wrote, on a clock, in its own chat. It runs with nobody in front of it and spends your tokens, so it is off until you turn it on</description>
+		</key>
+		<key name="ambient-tasks" type="s">
+			<default>"[{\"id\":\"about-to-miss\",\"title\":\"About to miss\",\"question\":\"What am I about to miss, and what should I do about it? I do not see this conversation while the clock runs, so put what matters where I will see it: one short notification for anything worth acting on, and a question when you cannot go on without my answer. The rest stays in the transcript.\",\"interval\":10,\"notify\":\"notify\"}]"</default>
+			<summary>Scheduled questions</summary>
+			<description>JSON array of the questions to ask on a clock: per row id, title, question, interval in minutes, model naming an llm-models row, and notify as transcript or notify. The settings page edits the first row and keeps the rest</description>
+		</key>
+		<key name="ambient-quiet" type="s">
+			<default>"{}"</default>
+			<summary>Quiet hours</summary>
+			<description>JSON object of start and end as hours of the day (0 to 24): inside that span no scheduled question runs</description>
+		</key>
+		<key name="ambient-keep" type="i">
+			<range min="1" max="48"/>
+			<default>5</default>
+			<summary>Scheduled rounds kept</summary>
+			<description>How many of the scheduled conversation's rounds it keeps: every older one is dropped from the chat and its file, because the state they reported is the state of an hour ago. The window that is kept is also how far back a round can tell it already reported something</description>
+		</key>
+		<key name="popup-timeout" type="i">
+			<range min="1" max="240"/>
+			<default>2</default>
+			<summary>Popup timeout</summary>
+			<description>Minutes a question or a permission prompt waits before it is taken away unanswered: the assistant hears timeout, and a prompt that was never answered denies for that one call</description>
+		</key>
+		<key name="source-icons" type="s">
+			<default>"{}"</default>
+			<summary>Tool source icons</summary>
+			<description>JSON object of tool-source name (gnome, assistant, workspace, or an added MCP server) mapped to the icon-name drawn for that source's own circle and for its tools when nothing else matches</description>
+		</key>
+		<key name="window-menu" type="b">
+			<default>true</default>
+			<summary>Window menu</summary>
+			<description>Show the assistant prompts in the window context menus</description>
+		</key>
+		<key name="assistant-popup" type="b">
+			<default>true</default>
+			<summary>Popup assistant</summary>
+			<description>Show the assistant when a menu prompt asks it something. Leaving it hidden only pays off with a speech engine enabled: the answer is read out and the window stays closed</description>
+		</key>
+		<key name="explain-prompt" type="s">
+			<default>"Explain the content of this {type}"</default>
+			<summary>Explanation prompt</summary>
+			<description>Explanation prompt used to prefix the applicable menu item</description>
+		</key>
+		<key name="summarize-prompt" type="s">
+			<default>"Summarize the content of this {type}"</default>
+			<summary>Summarization prompt</summary>
+			<description>Summarization prompt used to prefix the applicable menu item</description>
+		</key>
+		<key name="translate-prompt" type="s">
+			<default>"Translate the content of this {type}"</default>
+			<summary>Translation prompt</summary>
+			<description>Translation prompt used to prefix the applicable menu item</description>
+		</key>
+		<key name="system-prompt" type="s">
+			<default>'Explain your reasoning, do not state the obvious. Don\'t introduce yourself, be polite but to the point. Never assume, always verify. You can reply with markdown.'</default>
+			<summary>System prompt</summary>
+			<description>The instructions every chat starts with, after the line that says it is Dot, that line is built in and cannot be cleared; empty leaves it alone</description>
+		</key>
+	</schema>
+</schemalist>

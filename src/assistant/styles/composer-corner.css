@@ -1,0 +1,34 @@
+/* =============================================================================================================
+	Dot
+==============================================================================================================
+	Copyright (c) 2026, 2nv2u <info@2nv2u.com>
+	This work is distributed under GPLv3, see LICENSE for more information.
+============================================================================================================= */
+
+/* The composer's corner, the rules that are not the disc system: the discs
+   themselves live in styles/discs.css, one system over the corners, the popover's
+   cog and the bubbles. */
+
+/* The staged pick: the plus wears a filled accent disc and the accent's own
+   foreground glyph, a file standing said without the pointer arriving. It
+   answers the ghost face (styles/discs.css) at a higher specificity; hover keeps
+   the accent, the state does not blink away under the hand.
+   */
+.chat-input-bar button.attach.attached {
+  background-color: @accent_bg_color;
+  color: @accent_fg_color;
+}
+
+.chat-input-bar button.attach.attached:hover {
+  background-color: @accent_bg_color;
+  color: @accent_fg_color;
+}
+
+/* The cadence pill (composer/composer.js): the journal row's left control, the row's
+   own label made clickable, text plus the arrow rather than a corner's disc. */
+.chat-notice .cadence > button {
+  min-height: 32px;
+  padding: 0 10px;
+  margin: 4px 8px;
+  border-radius: 100px;
+}

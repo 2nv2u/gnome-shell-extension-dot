@@ -1,10 +1,10 @@
 {
-  "description": "Artificial intelligence LLM chat integration and MCP server exposing the shell environment",
-  "name": "AI Assistant",
-  "shell-version": ["49", "50"],
-  "url": "https://github.com/2nv2u/gnome-shell-extension-ai-assistant",
-  "uuid": "ai-assistant@gnome.2nv2u.com",
-  "gettext-domain": "ai-assistant@gnome.2nv2u.com",
-  "settings-schema": "org.gnome.shell.extensions.ai-assistant",
+  "description": "[PREVIEW RELEASE] Your point of contact - a GNOME Shell extension assistant using artificial intelligence LLM integration with agentic features controlling GNOME shell, MCP, Text to Speech and Speech to Text.",
+  "name": "Dot",
+  "shell-version": ["50", "51"],
+  "url": "https://github.com/2nv2u/gnome-shell-extension-dot",
+  "uuid": "dot@gnome.2nv2u.com",
+  "gettext-domain": "dot@gnome.2nv2u.com",
+  "settings-schema": "org.gnome.shell.extensions.dot",
   "version": 2
 }

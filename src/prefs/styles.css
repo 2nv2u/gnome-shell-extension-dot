@@ -1,0 +1,60 @@
+/* =============================================================================================================
+	Dot
+===============================================================================================================
+	Copyright (c) 2026, 2nv2u <info@2nv2u.com>
+	This work is distributed under GPLv3, see LICENSE for more information.
+============================================================================================================= */
+
+/* The preferences window's own styling — everything that is not the verdict
+   control's, which rides styles/verdict.css, the one file over both surfaces.
+   Loaded through its own provider beside that file's (a provider resets on
+   load, gtkcssprovider.c). */
+
+/* The `nested` class on the inner list box draws the row separators the expander
+   expects; the window drops the duplicate background it brings, shading twice
+   reads as a different kind of panel. */
+row.expander scrolledwindow list.nested { background: none; }
+
+/* The default-model star colours the icon node, never the button: the button
+   stays flat, and @accent_color follows the accent the user picked. */
+.model-default image { color: @accent_color; }
+
+/* A tool the model does not see wears the conceal face drawn barely visible, so
+   the many stay quiet; the revealed one draws at full strength. The fade lands
+   on the icon, not the button. */
+.concealed {
+  opacity: 0.15;
+}
+
+/* The Tools page's glyph slot: the image and the button prefixes wear one
+   footprint, minimums zeroed and one padding, because a button's theme padding
+   and minimums would inset its glyph and grow the row beside a built-in's
+   image. */
+.source-glyph {
+  min-width: 0;
+  min-height: 0;
+  padding: 6px;
+}
+
+/* The prompt fields (system prompt, scheduled prompt): a `textview` draws no
+   background of its own, so its scrolled window carries the inset fill, the
+   radius and the corner, and the text view is made transparent inside it. The
+   radius is also the clip — GTK wraps an overflow-hidden widget's children in a
+   rounded clip of its padding box, which would square the text view's top
+   corners with the field. */
+scrolledwindow.prompt-field {
+  border: 2px solid alpha(@accent_color, 0);
+  border-radius: 12px;
+  background-color: alpha(currentColor, 0.08);
+}
+
+scrolledwindow.prompt-field textview,
+scrolledwindow.prompt-field textview text {
+  background-color: transparent;
+}
+
+/* Focus moves the border's colour only, never its width: a thicker border
+   shifts the text a pixel per click. */
+scrolledwindow.prompt-field:focus-within {
+  border-color: @accent_color;
+}

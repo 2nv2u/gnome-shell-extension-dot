@@ -1,0 +1,73 @@
+/* =============================================================================================================
+	Dot
+===============================================================================================================
+	Copyright (c) 2026, 2nv2u <info@2nv2u.com>
+	This work is distributed under GPLv3, see LICENSE for more information.
+============================================================================================================= */
+
+/* New-chat button: a clone of the theme's navigation-sidebar row box, the themed
+   button's extra height and border shifted the list. */
+.new-chat-button {
+  margin: 0 6px 2px;
+  min-height: 36px;
+  padding: 0 8px;
+  border-width: 0;
+}
+
+/* The theme pads the sidebar list's top; with the plus right above, that padding lands
+   between the two, so the button's own bottom margin is the gap. */
+.navigation-sidebar {
+  padding-top: 0;
+}
+
+/* A sidebar row's dots menu: hidden until the pointer is on the row, drawn while
+   its menu is open; the opacity ladder's order is load-bearing. */
+.chat-row-menu {
+  /* 1px all round: the hover/fill box breathes beside the row's edge and the entry. */
+  margin: 1px;
+}
+
+.chat-row-menu,
+.chat-row-menu > button {
+  padding: 0;
+  min-width: 32px;
+  min-height: 32px;
+  border-width: 0;
+  margin: 1px;
+  border-radius: 6px;
+}
+
+.navigation-sidebar > row .chat-row-menu {
+  opacity: 0;
+}
+
+.navigation-sidebar > row:hover .chat-row-menu {
+  opacity: 0.65;
+}
+
+.navigation-sidebar > row:hover .chat-row-menu:hover {
+  opacity: 1;
+}
+
+.navigation-sidebar > row .chat-row-menu.menu-open {
+  opacity: 1;
+}
+
+/* While a row renames the dots become the checkmark that commits the name, drawn whatever the
+   pointer is doing: the keyboard holds the rename, not the mouse. */
+.navigation-sidebar > row .chat-row-menu.rename-confirm {
+  opacity: 1;
+  background-color: @accent_bg_color;
+}
+
+.navigation-sidebar > row {
+  padding: 0;
+}
+
+.navigation-sidebar > row > box > label {
+  margin: 0 8px;
+}
+
+.navigation-sidebar entry {
+  margin: 0;
+}

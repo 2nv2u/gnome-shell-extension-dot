@@ -3,20 +3,20 @@
   <mask id="mask">
     <rect x="125" y="125" width="250" height="250" style="stroke:#ffffff; stroke-width:250px"/>
     <rect style="fill:none; stroke:#000000; stroke-width:90" x="100" y="160" width="300" height="80" rx="45" ry="45"/>
-    <ellipse style="opacity:0.5; fill:none; stroke:#000000; stroke-width:36" cx="160" cy="370" rx="18" ry="18"/>
-    <ellipse style="opacity:0.5; fill:none; stroke:#000000; stroke-width:36" cx="250" cy="370" rx="18" ry="18"/>
-    <ellipse style="opacity:0.5; fill:none; stroke:#000000; stroke-width:36" cx="340" cy="370" rx="18" ry="18"/>
+    <!-- <circle style="opacity:0.5; fill:none; stroke:#000000; stroke-width:36" cx="160" cy="370" r="18"/>
+    <circle style="opacity:0.5; fill:none; stroke:#000000; stroke-width:36" cx="250" cy="370" r="18"/>
+    <circle style="opacity:0.5; fill:none; stroke:#000000; stroke-width:36" cx="340" cy="370" r="18"/> -->
     <g style="fill:none; stroke:#000000; stroke-width:2.4px" transform="scale(25) translate(16.8,10.4) rotate(45)">
         <rect y="1" x="3.5" height="7" width="2" />
         <rect y="3.5" x="1" height="2" width="7" />
     </g>
   </mask>
   <g style="opacity:0.2; fill:#000000">
-    <ellipse mask="url(#mask)" cx="250" cy="250" rx="250" ry="250"/>
+    <circle mask="url(#mask)" cx="250" cy="250" r="250" />
     <path transform="translate(145,470) rotate(135) scale(20)" d="m 0.6,1.1 L6,4 L0.6,6.8 z" />
   </g>
-  <ellipse style="opacity:0.2; fill:#000000" cx="150" cy="200" rx="50" ry="50"/>
-  <ellipse style="opacity:0.2; fill:#000000" cx="350" cy="200" rx="50" ry="50"/>
+  <circle style="opacity:0.2; fill:#000000" cx="150" cy="200" r="50"/>
+  <circle style="opacity:0.2; fill:#000000" cx="350" cy="200" r="50"/>
   <g style="stroke:none; fill:#000000" transform="scale(25) translate(16.8,10.4) rotate(45)">
       <rect y="1" x="3.5" height="7" width="2" />
       <rect y="3.5" x="1" height="2" width="7" />

@@ -1,237 +1,1545 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
-#, fuzzy
+# Translation template for the Dot extension. Copy to <lang>.po, fill the
+# msgstrs, and commit, make.sh compiles po/*.po into src/locale/.
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-05-26 12:58+0200\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"Language: \n"
+"Project-Id-Version: dot\n"
+"POT-Creation-Date: 2026-12-12 22:55+0000\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "ai-assistant"
-msgstr "AI Assistant"
-
-msgid "openwebui"
-msgstr "Open WebUI"
-
-msgid "chatgpt"
-msgstr "OpenAI ChatGPT"
-
-msgid "gemini"
-msgstr "Google Gemini"
-
-msgid "grok"
-msgstr "xAI Grok"
-
-msgid "perplexity"
-msgstr "Perplexity"
-
-msgid "huggingface"
-msgstr "HuggingFace Chat"
-#: src/panelMenu.js:36
-msgid "Hide"
+#: src/assistant/tool/views.js:328
+msgid "The machine itself: state, storage, devices, services, the journal, updates and processes"
 msgstr ""
 
-#: src/panelMenu.js:45
-msgid "Show"
+#: src/assistant/tool/views.js:15
+msgid "System"
 msgstr ""
 
-#: src/panelMenu.js:61
-msgid "Start"
+#: src/assistant/tool/views.js:1
+msgid "System tools"
 msgstr ""
 
-#: src/panelMenu.js:67
-msgid "Reset"
+#: src/assistant/window/workspaceFiles.js:98
+msgid "A file named {name} already stands in the workspace. Replace it with the one you picked?"
 msgstr ""
 
-#: src/panelMenu.js:76
-msgid "Quit"
+#: src/assistant/tool/scopePager.js:96
+msgid "A narrower scope"
 msgstr ""
 
-#: src/prefs.js:94 src/prefs.js:364
-msgid "AI Assistant"
+#: src/assistant/tool/scopePager.js:101
+msgid "A wider scope"
 msgstr ""
 
-#: src/prefs.js:96
-msgid "You can change the assistant you would like to integrate"
+#: src/assistant/window/status/tools.js:186
+msgid "Allow"
 msgstr ""
 
-#: src/prefs.js:109
+#: src/assistant/tool/scopePager.js:40
+msgid "Allow for all chats"
+msgstr ""
+
+#: src/assistant/tool/scopePager.js:32
+msgid "Allow for this chat"
+msgstr ""
+
+#: src/assistant/window/status/tools.js:191
+msgid "Allow in this chat"
+msgstr ""
+
+#: src/assistant/tool/scopePager.js:24
+msgid "Allow once"
+msgstr ""
+
+#: src/assistant/tool/permissions.js:403
+msgid "Allow this action?"
+msgstr ""
+
+#: src/assistant/window/status/tools.js:186
+msgid "Ask"
+msgstr ""
+
+#: src/assistant/window/surface/window.js:79
+msgid "Ask Dot on this chat"
+msgstr ""
+
+#: src/assistant/window/status/tools.js:190
+msgid "Ask before every call"
+msgstr ""
+
+#: src/assistant/window/composer/journal.js:67
+msgid "Ask now"
+msgstr ""
+
+#: src/assistant/window/stream/bubbles.js:387
+msgid "Ask this question again"
+msgstr ""
+
+#: src/assistant/window/composer/composer.js:450
+msgid "Ask {name}"
+msgstr ""
+
+#: src/assistant/window/composer/composer.js:455
+msgid "Ask {name} • {model}"
+msgstr ""
+
+#: src/assistant/window/composer/composer.js:95
+msgid "Ask {name}…"
+msgstr ""
+
+#: src/assistant/window/composer/journal.js:219
+msgid "Asks every {prose}"
+msgstr ""
+
+#: src/assistant/tool/views.js:12
 msgid "Assistant"
 msgstr ""
 
-#: src/prefs.js:110
-msgid "The assistant to be used in the panel"
+#: src/assistant/tool/views.js:1
+msgid "Assistant tools"
 msgstr ""
 
-#: src/prefs.js:117
-msgid "Assistant URI"
+#: src/assistant/window/composer/composer.js:145 src/assistant/window/composer/composer.js:420
+msgid "Attach a file to the workspace"
 msgstr ""
 
-#: src/prefs.js:118
-msgid "URI for the assistant service"
+#: src/assistant/window/stream/view.js:182
+msgid "Back to the newest message"
 msgstr ""
 
-#: src/prefs.js:126
-msgid "Assistant branding"
+#: src/assistant/tool/views.js:322
+msgid "Built into Dot, windows, workspaces, screenshots, the clipboard, applications and power"
 msgstr ""
 
-#: src/prefs.js:127
-msgid "Use the official assistant branding"
+#: src/assistant/tool/shell.js:245
+msgid "Change a window?"
 msgstr ""
 
-#: src/prefs.js:160
-msgid "Settings"
+#: src/assistant/tool/clipboard.js:49
+msgid "Change the clipboard?"
 msgstr ""
 
-#: src/prefs.js:162
+#: src/assistant/window/assembly.js:142 src/assistant/window/chat/header.js:90
+msgid "Chats"
+msgstr ""
+
+#: src/assistant/window/workspaceFiles.js:68
+msgid "Choose a file"
+msgstr ""
+
+#: src/assistant/a2ui/controls.js:197
+msgid "Choose a file…"
+msgstr ""
+
+#: src/assistant/window/acts.js:289
+msgid "Clear"
+msgstr ""
+
+#: src/assistant/tool/shell.js:400
+msgid "Clear notifications?"
+msgstr ""
+
+#: src/assistant/window/composer/journal.js:54
+msgid "Clear this journal, the clock's next ask starts it again"
+msgstr ""
+
+#: src/assistant/window/acts.js:284
+msgid "Clear this journal?"
+msgstr ""
+
+#: src/assistant/window/surface/tabs.js:193
+msgid "Close {label}"
+msgstr ""
+
+#: src/assistant/window/status/panel.js:294
+msgid "Context {mark}{shown} of {window} tokens"
+msgstr ""
+
+#: src/assistant/window/status/panel.js:303
+msgid "Context {mark}{shown} tokens"
+msgstr ""
+
+#: src/assistant/window/stream/bubbles.js:377
+msgid "Copy this answer"
+msgstr ""
+
+#: src/assistant/window/stream/bubbles.js:377
+msgid "Copy this message"
+msgstr ""
+
+#: src/assistant/window/acts.js:249 src/assistant/window/chat/list.js:227
+msgid "Delete"
+msgstr ""
+
+#: src/assistant/tool/workspace/tools.js:205
+msgid "Delete a file from the workspace?"
+msgstr ""
+
+#: src/assistant/tool/assistant.js:115
+msgid "Delete this chat?"
+msgstr ""
+
+#: src/assistant/window/stream/bubbles.js:398
+msgid "Delete this question and everything after it"
+msgstr ""
+
+#: src/assistant/window/acts.js:235
+msgid "Delete this question?"
+msgstr ""
+
+#: src/assistant/window/status/tools.js:186
+msgid "Deny"
+msgstr ""
+
+#: src/assistant/tool/scopePager.js:41
+msgid "Deny for all chats"
+msgstr ""
+
+#: src/assistant/tool/scopePager.js:33
+msgid "Deny for this chat"
+msgstr ""
+
+#: src/assistant/window/status/tools.js:192
+msgid "Deny in this chat"
+msgstr ""
+
+#: src/assistant/tool/scopePager.js:25
+msgid "Deny once"
+msgstr ""
+
+#: src/assistant/tool/question.js:43
+msgid "Dot is asking"
+msgstr ""
+
+#: src/assistant/tool/desktop/tools.js:235
+msgid "Dot wants the desktop's default app to open a file, folder or address. It opens on your screen, Dot does not read it."
+msgstr ""
+
+#: src/assistant/tool/shell.js:360
+msgid "Dot wants to capture your screen."
+msgstr ""
+
+#: src/assistant/tool/media.js:64
+msgid "Dot wants to cut a section out of the screenshot this chat captured and read it at full size."
+msgstr ""
+
+#: src/assistant/tool/workspace/tools.js:222
+msgid "Dot wants to delete everything it has written in its own workspace folder. There is no undo."
+msgstr ""
+
+#: src/assistant/tool/workspace/tools.js:206
+msgid "Dot wants to delete one file or folder from its own workspace folder."
+msgstr ""
+
+#: src/assistant/tool/shell.js:401
+msgid "Dot wants to dismiss them all."
+msgstr ""
+
+#: src/assistant/tool/desktop/tools.js:174
+msgid "Dot wants to kill a running process."
+msgstr ""
+
+#: src/assistant/tool/workspace/tools.js:64
+msgid "Dot wants to list the files in its own workspace folder."
+msgstr ""
+
+#: src/assistant/tool/desktop/tools.js:312
+msgid "Dot wants to lock, log out, or power off."
+msgstr ""
+
+#: src/assistant/tool/workspace/tools.js:113
+msgid "Dot wants to open a file from its workspace folder in the desktop's default app. It opens on your screen, Dot does not read it."
+msgstr ""
+
+#: src/assistant/tool/workspace/tools.js:87
+msgid "Dot wants to read a file it keeps in its own workspace folder."
+msgstr ""
+
+#: src/assistant/tool/workspace/tools.js:154
+msgid "Dot wants to read the files in its own workspace folder to find a pattern."
+msgstr ""
+
+#: src/assistant/tool/clipboard.js:31
+msgid "Dot wants to read what is copied."
+msgstr ""
+
+#: src/assistant/tool/clipboard.js:50
+msgid "Dot wants to replace what is copied."
+msgstr ""
+
+#: src/assistant/tool/shell.js:246
+msgid "Dot wants to resize, move or pin a window."
+msgstr ""
+
+#: src/assistant/tool/permissions.js:404
+msgid "Dot wants to run '{tool}'."
+msgstr ""
+
+#: src/assistant/tool/shell.js:381
+msgid "Dot wants to see your notifications."
+msgstr ""
+
+#: src/assistant/tool/desktop/tools.js:215
+msgid "Dot wants to start a program."
+msgstr ""
+
+#: src/assistant/tool/workspace/tools.js:185
+msgid "Dot wants to write a file in its own workspace folder."
+msgstr ""
+
+#: src/assistant/tool/views.js:317
+msgid "Dot's own window, its chats, and asking the user"
+msgstr ""
+
+#: src/assistant/tool/workspace/tools.js:221
+msgid "Empty the workspace?"
+msgstr ""
+
+#: src/assistant/window/status/panel.js:398
+msgid "Engines"
+msgstr ""
+
+#: src/assistant/window/composer/journal.js:94
+msgid "Every"
+msgstr ""
+
+#: src/assistant/tool/scopePager.js:36
+msgid "Every chat"
+msgstr ""
+
+#: src/assistant/tool/scopePager.js:37
+msgid "Every conversation, until it is reset in the preferences."
+msgstr ""
+
+#: src/assistant/window/acts.js:285
+msgid "Every question and answer in the scheduled chat is erased. The clock's next ask writes into it again. This cannot be undone."
+msgstr ""
+
+#: src/assistant/tool/views.js:324
+msgid "Files Dot reads and writes in this chat's own workspace folder"
+msgstr ""
+
+#: src/assistant/tool/views.js:310
+msgid "GNOME Shell"
+msgstr ""
+
+#: src/assistant/tool/views.js:301
+msgid "GNOME desktop tools"
+msgstr ""
+
+#: src/assistant/window/status/tools.js:25
+msgid "Has been set for all chats in Preferences"
+msgstr ""
+
+#: src/assistant/tool/desktop/tools.js:214
+msgid "Launch an application?"
+msgstr ""
+
+#: src/assistant/tool/media.js:63
+msgid "Look at part of the screenshot?"
+msgstr ""
+
+#: src/assistant/tool/workspace/tools.js:63
+msgid "Look in the workspace?"
+msgstr ""
+
+#: src/assistant/window/status/tools.js:62
+msgid "MCP tools"
+msgstr ""
+
+#: src/assistant/window/chat/header.js:100 src/assistant/chat/manager.js:24
+msgid "New chat"
+msgstr ""
+
+#: src/assistant/window/status/panel.js:270
+msgid "No model"
+msgstr ""
+
+#: src/assistant/window/composer/composer.js:215 src/assistant/window/composer/modelPicker.js:66
+msgid "No model configured"
+msgstr ""
+
+#: src/assistant/window/status/tools.js:162
+msgid "Not offered directly, reached through its source's list"
+msgstr ""
+
+#: src/assistant/window/composer/journal.js:157
+msgid "Nothing is typed into this conversation: the question is written on the Prompts page of the extension's settings. Split it to carry an answer somewhere you can type."
+msgstr ""
+
+#: src/assistant/window/composer/composer.js:226
+msgid "Nothing to answer with. Add a model on the extension's LLM preferences page, or in config.json when the app runs by itself."
+msgstr ""
+
+#: src/assistant/window/status/tools.js:161
+msgid "Offered directly on the wire as its own definition"
+msgstr ""
+
+#: src/assistant/tool/scopePager.js:29
+msgid "Only this conversation, a new chat asks again."
+msgstr ""
+
+#: src/assistant/tool/workspace/tools.js:112
+msgid "Open a file on the desktop?"
+msgstr ""
+
+#: src/assistant/window/chat/header.js:110
+msgid "Open this chat's workspace"
+msgstr ""
+
+#: src/assistant/tool/desktop/tools.js:234
+msgid "Open this on the desktop?"
+msgstr ""
+
+#: src/assistant/window/surface/tabs.js:209
+msgid "Pop {label} out into a window"
+msgstr ""
+
+#: src/assistant/window/status/panel.js:240
+msgid "Preferences"
+msgstr ""
+
+#: src/assistant/window/turn/notes.js:200
+msgid "Pressed \"{name}\""
+msgstr ""
+
+#: src/assistant/window/turn/notes.js:199
+msgid "Pressed \"{name}\" in \"{label}\""
+msgstr ""
+
+#: src/assistant/window/acts.js:187
+msgid "Re-ask"
+msgstr ""
+
+#: src/assistant/window/acts.js:173
+msgid "Re-ask this question?"
+msgstr ""
+
+#: src/assistant/tool/workspace/tools.js:86
+msgid "Read a file from the workspace?"
+msgstr ""
+
+#: src/assistant/tool/shell.js:380
+msgid "Read notifications?"
+msgstr ""
+
+#: src/assistant/tool/clipboard.js:30
+msgid "Read the clipboard?"
+msgstr ""
+
+#: src/assistant/window/stream/speech.js:105
+msgid "Read this answer out"
+msgstr ""
+
+#: src/assistant/window/chat/list.js:214
+msgid "Rename"
+msgstr ""
+
+#: src/assistant/window/workspaceFiles.js:104
+msgid "Replace"
+msgstr ""
+
+#: src/assistant/window/workspaceFiles.js:97
+msgid "Replace the file?"
+msgstr ""
+
+#: src/assistant/window/status/panel.js:212
+msgid "Reset this chat's tool decisions"
+msgstr ""
+
+#: src/assistant/chat/ambient.js:77 src/assistant/chat/scheduledJournals.js:71
+msgid "Scheduled"
+msgstr ""
+
+#: src/assistant/window/chat/header.js:71
+msgid "Search chats"
+msgstr ""
+
+#: src/assistant/window/chat/header.js:49
+msgid "Search conversations…"
+msgstr ""
+
+#: src/assistant/tool/workspace/tools.js:153
+msgid "Search the workspace?"
+msgstr ""
+
+#: src/assistant/a2ui/controls.js:250 src/assistant/window/composer/composer.js:24
+msgid "Send"
+msgstr ""
+
+#: src/assistant/window/stream/bubbles.js:249
+msgid "Show what this visual depicts"
+msgstr ""
+
+#: src/assistant/window/status/panel.js:405
+msgid "Speech to Text"
+msgstr ""
+
+#: src/assistant/window/chat/list.js:218
+msgid "Split"
+msgstr ""
+
+#: src/assistant/window/stream/bubbles.js:417
+msgid "Split this chat from here"
+msgstr ""
+
+#: src/assistant/window/chat/header.js:121
+msgid "Status"
+msgstr ""
+
+#: src/assistant/tool/desktop/tools.js:173
+msgid "Stop a process?"
+msgstr ""
+
+#: src/assistant/window/stream/speech.js:105
+msgid "Stop speaking"
+msgstr ""
+
+#: src/assistant/window/composer/composer.js:25
+msgid "Stop the answer"
+msgstr ""
+
+#: src/assistant/tool/views.js:309
+msgid "Surfaces"
+msgstr ""
+
+#: src/assistant/tool/views.js:1
+msgid "Surfaces tools"
+msgstr ""
+
+#: src/assistant/tool/shell.js:359
+msgid "Take a screenshot?"
+msgstr ""
+
+#: src/assistant/window/status/panel.js:404
+msgid "Text to Speech"
+msgstr ""
+
+#: src/assistant/window/stream/view.js:36
+msgid "The call never returned: the turn ended while it was open."
+msgstr ""
+
+#: src/assistant/tool/assistant.js:116
+msgid "The conversation is removed with it."
+msgstr ""
+
+#: src/assistant/tool/scopePager.js:21
+msgid "The next call asks again."
+msgstr ""
+
+#: src/assistant/window/acts.js:237
+msgid "The question and the {count} message after it are erased from this conversation. This cannot be undone."
+msgstr ""
+
+#: src/assistant/window/acts.js:243
+msgid "The question and the {count} messages after it are erased from this conversation. This cannot be undone."
+msgstr ""
+
+#: src/assistant/window/acts.js:175
+msgid "The question, its answer, and the {count} message after it are erased, and the question is asked again. This cannot be undone."
+msgstr ""
+
+#: src/assistant/window/acts.js:181
+msgid "The question, its answer, and the {count} messages after it are erased, and the question is asked again. This cannot be undone."
+msgstr ""
+
+#: src/assistant/tool/views.js:319
+msgid "The surfaces above the conversation, the model draws them with surface_set"
+msgstr ""
+
+#: src/assistant/window/turn/notes.js:28
+msgid "Thinking…"
+msgstr ""
+
+#: src/assistant/tool/scopePager.js:20
+msgid "This call"
+msgstr ""
+
+#: src/assistant/window/chat/list.js:244 src/assistant/tool/scopePager.js:28
+msgid "This chat"
+msgstr ""
+
+#: src/assistant/window/turn/notes.js:29
+msgid "Thought"
+msgstr ""
+
+#: src/assistant/tool/desktop/tools.js:311
+msgid "Use a power action?"
+msgstr ""
+
+#: src/assistant/window/composer/composer.js:26
+msgid "Voice input, not wired up yet"
+msgstr ""
+
+#: src/assistant/window/chat/header.js:154
+msgid "What Dot noticed"
+msgstr ""
+
+#: src/assistant/window/composer/modelPicker.js:65
+msgid "Which model answers: {model}"
+msgstr ""
+
+#: src/assistant/window/chat/list.js:223 src/assistant/tool/views.js:302
+msgid "Workspace"
+msgstr ""
+
+#: src/assistant/tool/views.js:302
+msgid "Workspace file tools"
+msgstr ""
+
+#: src/assistant/tool/workspace/tools.js:184
+msgid "Write a file in the workspace?"
+msgstr ""
+
+#: src/assistant/window/turn/notes.js:196
+msgid "an action"
+msgstr ""
+
+#: src/assistant/tool/origin.js:25
+msgid "asked by an MCP client on this machine"
+msgstr ""
+
+#: src/assistant/tool/origin.js:24
+msgid "asked by an MCP client, {client}"
+msgstr ""
+
+#: src/assistant/window/composer/journal.js:229
+msgid "day"
+msgstr ""
+
+#: src/assistant/window/composer/journal.js:238
+msgid "hour"
+msgstr ""
+
+#: src/assistant/window/turn/calls.js:254
+msgid "its tools were looked up, and none was used"
+msgstr ""
+
+#: src/assistant/window/status/tools.js:227
+msgid "no tools"
+msgstr ""
+
+#: src/assistant/window/status/panel.js:387
+msgid "not listening"
+msgstr ""
+
+#: src/assistant/window/status/panel.js:271
+msgid "nothing to ask, add one on the Models page"
+msgstr ""
+
+#: src/assistant/window/status/tools.js:112
+msgid "offline"
+msgstr ""
+
+#: src/assistant/window/status/panel.js:376 src/assistant/window/status/tools.js:112
+msgid "online"
+msgstr ""
+
+#: src/assistant/mcp/session.js:101
+msgid "server speaks MCP {version}, this client speaks {supported}"
+msgstr ""
+
+#: src/assistant/mcp/pool.js:201
+msgid "stdio is not supported here"
+msgstr ""
+
+#: src/assistant/window/status/panel.js:376
+msgid "stopped"
+msgstr ""
+
+#: src/assistant/window/status/panel.js:413
+msgid "to be built"
+msgstr ""
+
+#: src/assistant/window/status/panel.js:281 src/assistant/window/status/panel.js:283
+msgid "unknown model"
+msgstr ""
+
+#: src/assistant/window/composer/journal.js:231
+msgid "{count} d"
+msgstr ""
+
+#: src/assistant/window/composer/journal.js:229
+msgid "{count} day"
+msgstr ""
+
+#: src/assistant/window/composer/journal.js:232
+msgid "{count} days"
+msgstr ""
+
+#: src/assistant/window/composer/journal.js:240
+msgid "{count} h"
+msgstr ""
+
+#: src/assistant/window/composer/journal.js:238
+msgid "{count} hour"
+msgstr ""
+
+#: src/assistant/window/composer/journal.js:241
+msgid "{count} hours"
+msgstr ""
+
+#: src/assistant/window/composer/journal.js:245
+msgid "{count} min"
+msgstr ""
+
+#: src/assistant/window/composer/journal.js:246
+msgid "{count} minutes"
+msgstr ""
+
+#: src/assistant/window/status/panel.js:309
+msgid "{count} round"
+msgstr ""
+
+#: src/assistant/window/status/panel.js:310
+msgid "{count} rounds"
+msgstr ""
+
+#: src/assistant/window/status/panel.js:367
+msgid "{count} tools visible · auth {auth}"
+msgstr ""
+
+#: src/assistant/window/composer/composer.js:410
+msgid "{file} will be copied to the workspace when you send; right-click to clear"
+msgstr ""
+
+#: src/assistant/window/status/panel.js:192
+msgid "{name} Status"
+msgstr ""
+
+#: src/assistant/window/composer/journal.js:137 src/assistant/window/composer/journal.js:189
+msgid "{name} asks this one"
+msgstr ""
+
+#: src/assistant/window/composer/journal.js:188
+msgid "{name} asks this one • {model}"
+msgstr ""
+
+#: src/assistant/mcp/pool.js:213
+msgid "{online}/{total} online"
+msgstr ""
+
+#: src/assistant/window/status/panel.js:313
+msgid "{total} reported over {rounds}"
+msgstr ""
+
+#: src/assistant/window/status/tools.js:137
+msgid "… and {count} more"
+msgstr ""
+
+#: src/extension/panelMenu.js:57
+msgid "Hide"
+msgstr ""
+
+#: src/extension/panelMenu.js:66
+msgid "Show"
+msgstr ""
+
+#: src/extension/panelMenu.js:80
+msgid "Close"
+msgstr ""
+
+#: src/extension/panelMenu.js:89
+msgid "Quit"
+msgstr ""
+
+#: src/extension/panelMenu.js:104
+msgid "Start"
+msgstr ""
+
+#: src/extension/prompt.js:31
+msgid "Explain..."
+msgstr ""
+
+#: src/extension/prompt.js:39
+msgid "Summarize..."
+msgstr ""
+
+#: src/extension/prompt.js:47
+msgid "Translate..."
+msgstr ""
+
+#: src/extension/prompt.js:86
+msgid "Screenshot..."
+msgstr ""
+
+#: src/extension/prompt.js:94
+msgid "Selection..."
+msgstr ""
+
+#: src/prefs/audio.js:59
+msgid "Engine"
+msgstr ""
+
+#: src/prefs/audio.js:112
+#, javascript-format
+msgid "not installed · %s"
+msgstr ""
+
+#: src/prefs/audio.js:113
+msgid "missing package"
+msgstr ""
+
+#: src/prefs/audio.js:151 src/prefs/audio.js:159
+msgid "Voice"
+msgstr ""
+
+#: src/prefs/audio.js:153
+msgid "How the answers are spoken, by the text to speech engine chosen above"
+msgstr ""
+
+#: src/prefs/audio.js:161
+msgid "Voice the text to speech engine speaks with, e.g. af_sarah"
+msgstr ""
+
+#: src/prefs/base.js:197
+msgid "Could not write the file"
+msgstr ""
+
+#: src/prefs/base.js:220
+msgid "Could not read the file"
+msgstr ""
+
+#: src/prefs/base.js:227
+msgid "That file is not readable JSON"
+msgstr ""
+
+#: src/prefs/base.js:243 src/prefs/general.js:236 src/prefs/models.js:504
+#: src/prefs/tools.js:304 src/prefs/tools.js:423 src/prefs/tools.js:1109
+msgid "Cancel"
+msgstr ""
+
+#: src/prefs/base.js:244
+msgid "Import"
+msgstr ""
+
+#: src/prefs/base.js:264
+msgid "OK"
+msgstr ""
+
+#: src/prefs/general.js:43
+msgid "Dot"
+msgstr ""
+
+#: src/prefs/general.js:45
 msgid "You can change some default behavior and integrations"
 msgstr ""
 
-#: src/prefs.js:169
+#: src/prefs/general.js:51
 msgid "Hotkey"
 msgstr ""
 
-#: src/prefs.js:170
-msgid "Enable hotkey to open the assistant view"
+#: src/prefs/general.js:52
+msgid "Enable hotkey to open Dot"
 msgstr ""
 
-#: src/prefs.js:178
+#: src/prefs/general.js:59
 msgid "Key combination"
 msgstr ""
 
-#: src/prefs.js:179
+#: src/prefs/general.js:61
 msgid "Key combination to toggle the shortcuts overview"
 msgstr ""
 
-#: src/prefs.js:188
+#: src/prefs/general.js:71
 msgid "Hotkey can be changed if Super + Alt L is already used"
 msgstr ""
 
-#: src/prefs.js:191
+#: src/prefs/general.js:74
 msgid "Select a hotkey"
 msgstr ""
 
-#: src/prefs.js:204
+#: src/prefs/general.js:87
 msgid "New hotkey"
 msgstr ""
 
-#: src/prefs.js:243
+#: src/prefs/general.js:125
 msgid "Auto start"
 msgstr ""
 
-#: src/prefs.js:244
-msgid "Start the assistant view automatically"
+#: src/prefs/general.js:126
+msgid "Start Dot automatically"
 msgstr ""
 
-#: src/prefs.js:252
-msgid "Window menu"
+#: src/prefs/general.js:135
+msgid "Drop-down mode"
 msgstr ""
 
-#: src/prefs.js:253
-msgid "Show the assistant prompts in the window context menus"
+#: src/prefs/general.js:136
+msgid "Open Dot as a strip docked at the top of the screen"
 msgstr ""
 
-#: src/prefs.js:262
-msgid "MCP"
+#: src/prefs/general.js:145
+msgid "Drop-down height"
 msgstr ""
 
-#: src/prefs.js:264
-msgid "You can enable a MCP server to control your shell (Experimental)"
+#: src/prefs/general.js:149
+msgid "Percent of the screen the strip takes when it has something to show"
 msgstr ""
 
-#: src/prefs.js:271
-msgid "MCP server"
+#: src/prefs/general.js:162
+msgid "Transparent background"
 msgstr ""
 
-#: src/prefs.js:272
-msgid "Enable local shell MCP server"
+#: src/prefs/general.js:163
+msgid "Let the desktop show through the Dot window"
 msgstr ""
 
-#: src/prefs.js:280
-msgid "MCP server port"
+#: src/prefs/general.js:172
+msgid "Idle timeout"
 msgstr ""
 
-#: src/prefs.js:281
-msgid "Port to run the MCP server on"
+#: src/prefs/general.js:178
+msgid ""
+"Minutes left alone before opening it starts a new chat; 0 never goes idle"
 msgstr ""
 
-#: src/prefs.js:312
-msgid "Prompts"
+#: src/prefs/general.js:185
+msgid "Popup timeout"
 msgstr ""
 
-#: src/prefs.js:314
+#: src/prefs/general.js:191
+msgid ""
+"Minutes a question or a confirmation waits before it is taken away: Dot "
+"hears timeout, and a confirmation denies for that one call"
+msgstr ""
+
+#: src/prefs/general.js:199 src/prefs/general.js:213 src/prefs/general.js:237
+#: src/prefs/tools.js:305
+msgid "Reset"
+msgstr ""
+
+#: src/prefs/general.js:201
+msgid "Returns every setting on every page to what the extension ships with"
+msgstr ""
+
+#: src/prefs/general.js:207
+msgid "Reset all preferences"
+msgstr ""
+
+#: src/prefs/general.js:209
+msgid ""
+"Name and prompts, models and their keys, MCP servers, tool policy, engines"
+msgstr ""
+
+#: src/prefs/general.js:229
+msgid "Reset all preferences?"
+msgstr ""
+
+#: src/prefs/general.js:231
+msgid ""
+"Hotkey, prompts, drop-down settings, models and their keys, MCP servers, "
+"tool policy and engines all go back to what the extension ships with. This "
+"cannot be undone."
+msgstr ""
+
+#: src/prefs/models.js:27
+msgid "LLM Models"
+msgstr ""
+
+#: src/prefs/models.js:29
+msgid ""
+"The models Dot can talk to, in order: the starred one is what a new chat "
+"starts on. Each carries its own address and key; switching one off hides it "
+"from the chat's model button without deleting it"
+msgstr ""
+
+#: src/prefs/models.js:39
+msgid "Add a model"
+msgstr ""
+
+#: src/prefs/models.js:51
+msgid "Export the models to a file"
+msgstr ""
+
+#: src/prefs/models.js:56
+msgid "Import models from a file"
+msgstr ""
+
+#: src/prefs/models.js:98
+msgid "No models"
+msgstr ""
+
+#: src/prefs/models.js:99
+msgid "Add one for Dot to talk to"
+msgstr ""
+
+#: src/prefs/models.js:139
+msgid "The model a new chat starts on"
+msgstr ""
+
+#: src/prefs/models.js:140
+msgid "Make this the model a new chat starts on"
+msgstr ""
+
+#: src/prefs/models.js:170
+msgid "Add another model at this address"
+msgstr ""
+
+#: src/prefs/models.js:175
+msgid "Edit this model"
+msgstr ""
+
+#: src/prefs/models.js:182
+msgid "Remove this model"
+msgstr ""
+
+#: src/prefs/models.js:214
+msgid "set"
+msgstr ""
+
+#: src/prefs/models.js:214 src/prefs/models.js:221
+msgid "not set"
+msgstr ""
+
+#: src/prefs/models.js:220
+msgid "{count} tokens"
+msgstr ""
+
+#: src/prefs/models.js:252
+msgid "the built-in address"
+msgstr ""
+
+#: src/prefs/models.js:265
+msgid "the built-in default"
+msgstr ""
+
+#: src/prefs/models.js:276
+msgid "OpenAI-compatible"
+msgstr ""
+
+#: src/prefs/models.js:277
+msgid "built-in default"
+msgstr ""
+
+#: src/prefs/models.js:283
+msgid "Export models"
+msgstr ""
+
+#: src/prefs/models.js:292
+msgid "Import models"
+msgstr ""
+
+#: src/prefs/models.js:296
+msgid "That file is not a model list"
+msgstr ""
+
+#: src/prefs/models.js:297
+msgid "Expected a list of models."
+msgstr ""
+
+#: src/prefs/models.js:303
+msgid "Replace the current models?"
+msgstr ""
+
+#: src/prefs/model/model.js
+#, javascript-format
+msgid ""
+"%d %s in this file will replace the ones set now, any API keys in the file "
+"moving to the keyring. This cannot be undone."
+msgstr ""
+
+#: src/prefs/models.js:311
+msgid "model"
+msgstr ""
+
+#: src/prefs/models.js:311
+msgid "models"
+msgstr ""
+
+#: src/prefs/models.js:333 src/prefs/models.js:361
+msgid "Add model"
+msgstr ""
+
+#: src/prefs/models.js:344
+msgid "Model"
+msgstr ""
+
+#: src/prefs/models.js:375 src/prefs/tools.js:1075
+msgid "Name"
+msgstr ""
+
+#: src/prefs/models.js:377
+msgid "Model id, what the endpoint is asked for"
+msgstr ""
+
+#: src/prefs/models.js:387
+msgid "Provider"
+msgstr ""
+
+#: src/prefs/models.js:389
+msgid "a hosted service fixes its address, your own server sets it below"
+msgstr ""
+
+#: src/prefs/models.js:395
+msgid "API address, empty uses the built-in default"
+msgstr ""
+
+#: src/prefs/models.js:404
+msgid "API key, empty sends no key"
+msgstr ""
+
+#: src/prefs/models.js:407
+msgid "Context window (tokens)"
+msgstr ""
+
+#: src/prefs/models.js:409
+msgid ""
+"The model's token budget, for context management, hold the minus or plus and "
+"the value doubles every half second"
+msgstr ""
+
+#: src/prefs/models.js:424
+msgid "Enabled"
+msgstr ""
+
+#: src/prefs/models.js:444
+msgid ""
+"saved for a preset this version no longer offers, it keeps that address "
+"until you pick another"
+msgstr ""
+
+#: src/prefs/models.js:498 src/prefs/tools.js:1103
+msgid "Add"
+msgstr ""
+
+#: src/prefs/models.js:498 src/prefs/tools.js:1103
+msgid "Save"
+msgstr ""
+
+#: src/prefs/models.js:538
+msgid "A model with that id already exists"
+msgstr ""
+
+#: src/prefs/model/dialog.js
+msgid "The API key could not be stored"
+msgstr ""
+
+#: src/prefs/prompts.js:45
+msgid "System prompt"
+msgstr ""
+
+#: src/prefs/prompts.js:47
+msgid ""
+"The instructions every chat starts with. The line that says it is Dot is "
+"built in, so clearing this leaves just that line"
+msgstr ""
+
+#: src/prefs/prompts.js:66 src/prefs/prompts.js:247
+msgid "Save this prompt"
+msgstr ""
+
+#: src/prefs/prompts.js:81
+msgid "Menu prompts"
+msgstr ""
+
+#: src/prefs/prompts.js:83
 msgid ""
 "You can change the default prompts added to the clipboard and selected text"
 msgstr ""
 
-#: src/prefs.js:321
-msgid "Popup assistant"
+#: src/prefs/prompts.js:89
+msgid "Window menu"
 msgstr ""
 
-#: src/prefs.js:323
-msgid ""
-"Show assistant on prompt, leaving it hidden is useful when enabling reading "
-"the responses outloud"
+#: src/prefs/prompts.js:90
+msgid "Show Dot's prompts in the window context menus"
 msgstr ""
 
-#: src/prefs.js:332
+#: src/prefs/prompts.js:97
+msgid "Popup Dot"
+msgstr ""
+
+#: src/prefs/prompts.js:99
+msgid "Show Dot on prompt; off leaves it closed while the answer is read out"
+msgstr ""
+
+#: src/prefs/prompts.js:107
 msgid "Explanation prompt"
 msgstr ""
 
-#: src/prefs.js:333
+#: src/prefs/prompts.js:109
 msgid "Explanation prompt used to prefix the applicable menu item"
 msgstr ""
 
-#: src/prefs.js:341
+#: src/prefs/prompts.js:117
 msgid "Summarization prompt"
 msgstr ""
 
-#: src/prefs.js:342
+#: src/prefs/prompts.js:119
 msgid "Summarization prompt used to prefix the applicable menu item"
 msgstr ""
 
-#: src/prefs.js:350
+#: src/prefs/prompts.js:127
 msgid "Translation prompt"
 msgstr ""
 
-#: src/prefs.js:351
+#: src/prefs/prompts.js:129
 msgid "Translation prompt used to prefix the applicable menu item"
 msgstr ""
 
-#: src/prefs.js:370
+#: src/prefs/prompts.js:164
+msgid "Apply"
+msgstr ""
+
+#: src/prefs/prompts.js:185
+msgid "Scheduled prompt"
+msgstr ""
+
+#: src/prefs/prompts.js:187
+msgid ""
+"Asks a prompt of your own, on a clock, into a conversation pinned to the "
+"bottom of the list"
+msgstr ""
+
+#: src/prefs/prompts.js:194
+msgid "Ask on a clock"
+msgstr ""
+
+#: src/prefs/prompts.js:196
+msgid ""
+"It runs unattended and spends your tokens; an unanswered question or prompt "
+"expires at the timeout on the General page"
+msgstr ""
+
+#: src/prefs/prompts.js:207
+msgid "Keep the last"
+msgstr ""
+
+#: src/prefs/prompts.js:213
+msgid ""
+"Rounds of that conversation it keeps, older ones are dropped from it, and "
+"this is also how far back it can tell you it already said something"
+msgstr ""
+
+#: src/prefs/prompts.js:225
+msgid "The prompt"
+msgstr ""
+
+#: src/prefs/tools.js:83
+msgid "What Dot may do, and where its tools come from"
+msgstr ""
+
+#: src/prefs/tools.js:88
+msgid "MCP clients"
+msgstr ""
+
+#: src/prefs/tools.js:90
+msgid ""
+"Dot's sources of tools. Open a row to see the tools it contributes and what "
+"each of them may do. The two families built into Dot are part of it, so they "
+"can be switched off but not removed; a server you add can be both. The "
+"connection is plain HTTP, so a server on an address Dot can reach needs "
+"nothing installed"
+msgstr ""
+
+#: src/prefs/tools.js:102
+msgid "Add an MCP server"
+msgstr ""
+
+#: src/prefs/tools.js:114
+msgid "Export the MCP servers to a file"
+msgstr ""
+
+#: src/prefs/tools.js:119
+msgid "Import MCP servers from a file"
+msgstr ""
+
+#: src/prefs/tools.js:135 src/prefs/tools.js:1059
+msgid "MCP server"
+msgstr ""
+
+#: src/prefs/tools.js:137
+msgid ""
+"Dot's own endpoint: it serves its tools to other MCP clients on 127.0.0.1. "
+"It is part of Dot itself, so it needs nothing installed and follows the tool "
+"policy, a tool you denied is not listed"
+msgstr ""
+
+#: src/prefs/tools.js:146
+msgid "Serve Dot's tools"
+msgstr ""
+
+#: src/prefs/tools.js:153
+msgid "Port"
+msgstr ""
+
+#: src/prefs/tools.js:155
+msgid "Port the /mcp endpoint listens on, on 127.0.0.1 only"
+msgstr ""
+
+#: src/prefs/tools.js:175
+msgid "Key"
+msgstr ""
+
+#: src/prefs/tools.js:177
+msgid ""
+"Bearer key external MCP clients must send; empty lets any local client "
+"connect"
+msgstr ""
+
+#: src/prefs/tools.js:292
+msgid "Reset these tools?"
+msgstr ""
+
+#: src/prefs/tools.js:295
+#, javascript-format
+msgid ""
+"%d %s of this source go back to asking before they run, and to how they are "
+"offered by default, a tool the app offers directly stays offered. Every "
+"choice made for them is removed."
+msgstr ""
+
+#: src/prefs/tools.js:301
+msgid "tool"
+msgstr ""
+
+#: src/prefs/tools.js:301
+msgid "tools"
+msgstr ""
+
+#: src/prefs/tools.js:387
+msgid "Icon name"
+msgstr ""
+
+#: src/prefs/tools.js:417 src/prefs/tools.js:444
+msgid "Set"
+msgstr ""
+
+#: src/prefs/tools.js:444
+msgid "Remove"
+msgstr ""
+
+#: src/prefs/tools.js:450
+msgid "Empty, this already uses Dot's own icon"
+msgstr ""
+
+#: src/prefs/tools.js:459
+msgid "The icon theme has no icon with that name, it would draw nothing"
+msgstr ""
+
+#: src/prefs/tools.js:482
+msgid "Icon for this source"
+msgstr ""
+
+#: src/prefs/tools.js:484
+msgid ""
+"An icon-theme name, such as folder-open-symbolic. It is drawn for this "
+"source and for its tools when nothing else matches."
+msgstr ""
+
+#: src/prefs/tools.js:498
+msgid "Icon for this tool"
+msgstr ""
+
+#: src/prefs/tools.js:500
+msgid ""
+"An icon-theme name, such as document-open-symbolic. It is drawn for this "
+"tool wherever Dot shows it."
+msgstr ""
+
+#: src/prefs/tools.js:552
+msgid "Dot not running"
+msgstr ""
+
+#: src/prefs/tools.js:553
+msgid "Start Dot to see its tools"
+msgstr ""
+
+#: src/prefs/tools.js:563 src/prefs/tools.js:567
+msgid "No tools"
+msgstr ""
+
+#: src/prefs/tools.js:564
+msgid "Dot has no tool table yet"
+msgstr ""
+
+#: src/prefs/tools.js:569
+msgid "This server is offline, or it offers none"
+msgstr ""
+
+#: src/prefs/tools.js:621
+msgid "Set the icon this tool is drawn as"
+msgstr ""
+
+#: src/prefs/tools.js:657
+msgid "{count} allowed"
+msgstr ""
+
+#: src/prefs/tools.js:661
+msgid "{count} denied"
+msgstr ""
+
+#: src/prefs/tools.js:665
+msgid "{count} ask first"
+msgstr ""
+
+#: src/prefs/tools.js:671
+msgid "{count} direct"
+msgstr ""
+
+#: src/prefs/tools.js:674
+msgid "{count} in the list"
+msgstr ""
+
+#: src/prefs/tools.js:682
+msgid "{count} tool"
+msgstr ""
+
+#: src/prefs/tools.js:683
+msgid "{count} tools"
+msgstr ""
+
+#: src/prefs/tools.js:692
+msgid ""
+"Offer directly, the model is handed this tool as a definition of its own, "
+"instead of only through its source's list action"
+msgstr ""
+
+#: src/prefs/tools.js:699
+msgid "Offered already, untick to keep it behind its source's list"
+msgstr ""
+
+#: src/prefs/tools.js:704
+msgid "{bytes} characters on every round of every chat"
+msgstr ""
+
+#: src/prefs/tools.js:737
+msgid "Set the icon this source and its tools are drawn as"
+msgstr ""
+
+#: src/prefs/tools.js:748
+msgid ""
+"Reset these tools back to asking, and back to how they are offered by default"
+msgstr ""
+
+#: src/prefs/tools.js:759
+msgid "Edit this server"
+msgstr ""
+
+#: src/prefs/tools.js:766
+msgid "Remove this server"
+msgstr ""
+
+#: src/prefs/tools.js:812
+msgid "Link the workspace in the home folder"
+msgstr ""
+
+#: src/prefs/tools.js:814
+msgid ""
+"A link points at the workspace folder of the chat in front of Dot, and moves "
+"with it"
+msgstr ""
+
+#: src/prefs/tools.js:822
+msgid ""
+"The link is removed while no chat is open, and its folder is read-only while "
+"the session is idle"
+msgstr ""
+
+#: src/prefs/tools.js:837
+msgid "Link name"
+msgstr ""
+
+#: src/prefs/tools.js:841
+msgid "The name that link carries inside the home folder"
+msgstr ""
+
+#: src/prefs/tools.js:885
+#, javascript-format
+msgid ""
+"Make Dot's tools available to other MCP clients on http://127.0.0.1:%d/mcp"
+msgstr ""
+
+#: src/prefs/tools.js:982
+msgid "stdio · not supported"
+msgstr ""
+
+#: src/prefs/tools.js:1010
+msgid "Name taken by Dot"
+msgstr ""
+
+#: src/prefs/tools.js:1012
+msgid "A server cannot take the name of a built-in family"
+msgstr ""
+
+#: src/prefs/tools.js:1043
+msgid "Add server"
+msgstr ""
+
+#: src/prefs/tools.js:1077
+msgid "URL, http://host/mcp or https://…"
+msgstr ""
+
+#: src/prefs/tools.js:1142
+msgid "A server with that name already exists"
+msgstr ""
+
+#: src/prefs/tools.js:1149
+msgid "That name belongs to Dot's own tools"
+msgstr ""
+
+#: src/prefs/tools.js:1163
+msgid "Export MCP servers"
+msgstr ""
+
+#: src/prefs/tools.js:1175
+msgid "Import MCP servers"
+msgstr ""
+
+#: src/prefs/tools.js:1179
+msgid "That file is not a server list"
+msgstr ""
+
+#: src/prefs/tools.js:1180
+msgid "Expected a map of MCP servers."
+msgstr ""
+
+#: src/prefs/tools.js:1186
+msgid "Replace the current MCP servers?"
+msgstr ""
+
+#: src/prefs/tools.js:1189
+#, javascript-format
+msgid ""
+"%d %s in this file will replace the ones set now. This cannot be undone."
+msgstr ""
+
+#: src/prefs/tools.js:1194
+msgid "server"
+msgstr ""
+
+#: src/prefs/tools.js:1194
+msgid "servers"
+msgstr ""
+
+#: src/prefs.js:240
 msgid "copyright"
 msgstr ""
 
-#: src/prompt.js:27
-msgid "Explain..."
+#: src/assistant/tool/desktop/notifier.js:194
+msgid "Open"
 msgstr ""
 
-#: src/prompt.js:35
-msgid "Summarize..."
+#: src/prefs/model/dialog.js:183 src/prefs/model/model.js:231
+msgid "Off"
 msgstr ""
 
-#: src/prompt.js:43
-msgid "Translate..."
+#: src/prefs/model/dialog.js:140
+msgid "Reasoning effort"
 msgstr ""
 
-#: src/prompt.js:51
-msgid "Paste"
+#: src/prefs/model/dialog.js:142
+msgid ""
+"How hard the model thinks; Off sends no parameter and the endpoint "
+"decides"
 msgstr ""
 
-#: src/prompt.js:79
-msgid "Screenshot..."
+#: src/prefs/model/model.js:230
+msgid "Reasoning"
 msgstr ""
 
-#: src/prompt.js:84
-msgid "Selection..."
+#: src/prefs/model/dialog.js:235 src/prefs/model/dialog.js:269
+msgid "Levels this model supports"
 msgstr ""

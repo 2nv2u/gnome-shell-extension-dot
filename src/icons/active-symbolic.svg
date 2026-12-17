@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <mask id="mask">
+    <rect x="125" y="125" width="250" height="250" style="stroke:#ffffff; stroke-width:250px" />
+    <rect style="fill:none; stroke:#000000; stroke-width:90" x="100" y="160" width="300" height="80" rx="45" ry="45" />
+    <circle style="opacity:0.5; fill:none; stroke:#000000; stroke-width:36" cx="160" cy="370" r="18" />
+    <circle style="opacity:0.5; fill:none; stroke:#000000; stroke-width:36" cx="250" cy="370" r="18" />
+    <circle style="opacity:0.5; fill:none; stroke:#000000; stroke-width:36" cx="340" cy="370" r="18" />
+  </mask>
+  <g style="opacity:0.9; fill:#000000">
+    <circle mask="url(#mask)" cx="250" cy="250" r="250" />
+    <path transform="translate(145,470) rotate(135) scale(20)" d="m 0.6,1.1 L6,4 L0.6,6.8 z" />
+  </g>
+  <circle style="fill:#000000" cx="150" cy="200" r="50" />
+  <circle style="fill:#000000" cx="350" cy="200" r="50" />
+</svg>

@@ -1,0 +1,7 @@
+# Dev-only tooling for the engine daemon:
+#   black .        formatting (88-char, matches ruff.toml)
+#   ruff check .   lint + import order
+#   pylint .       must stay at 10.00/10 (.pylintrc)
+black
+ruff
+pylint

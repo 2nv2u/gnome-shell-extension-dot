@@ -1,3 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+.venv-check/
+.ruff_cache/
+.pytest_cache/
+
 *.zip
 src/locale
 src/schemas/gschemas.compiled
+temp/
+models/

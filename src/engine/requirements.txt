@@ -1,0 +1,11 @@
+# Deps for the engine daemon's venv (single source of truth, like the app's).
+
+# numpy/sounddevice drive the audio pipeline (analysis + playback); without them
+# the daemon falls back to mock TTS/STT. The real engines and their heavy native
+# deps are in requirements-audio.txt (best-effort, see compile.sh).
+#
+# Nothing MCP-related is here any more: the external servers and the assistant's
+# own endpoint are plain HTTP over libsoup, which the app already imports, so
+# they live in the app (assistant/mcp/) and this process serves audio only.
+numpy
+sounddevice

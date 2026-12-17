@@ -1,0 +1,95 @@
+/* =============================================================================================================
+	Dot
+==============================================================================================================
+	Copyright (c) 2026, 2nv2u <info@2nv2u.com>
+	This work is distributed under GPLv3, see LICENSE for more information.
+============================================================================================================= */
+
+/* The app's round buttons are one disc system across three areas: the composer's
+   corner, the status popover's cog, the bubbles' corner and the jump disc. Every
+   disc wears one of three faces, the ghost (no disc until the pointer arrives),
+   the normal disc (the theme's raised button) and the accent disc
+   (`suggested-action` or `destructive-action`), and no fourth, so no two areas
+   drift apart. The ghost lives only in the input bar. No disc carries a drop
+   shadow: libadwaita's buttons draw none, the faces do the telling apart, native
+   by construction. The seat, the extents and the radius, is per
+   context, the face is here, once. */
+
+/* The 40px seat, the composer's corner and the journal's corner and the jump
+   disc; the disc's 40px plus its 4px margin is also the field's shortest height
+The radius is written here so every disc
+   is round without leaning on `circular`, which lands on the MenuButton wrapper,
+   not the button, for the two pickers. */
+.chat-input-bar button.send,
+.chat-input-bar .model > button,
+.chat-input-bar button.attach,
+.chat-notice .model > button,
+.chat-notice button.circular,
+button.scroll-down {
+  min-width: 40px;
+  min-height: 40px;
+  padding: 0;
+  margin: 4px;
+  border-radius: 100px;
+  box-shadow: 0 0 20px @window_bg_color;
+}
+
+/* The jump disc sits a little lower over the stream than the corner's discs
+its opaque face, a class the widget carries,
+   is what keeps it readable over the words. */
+button.scroll-down {
+  margin-bottom: 8px;
+}
+
+/* The cog's seat: the popover's header row seats it, it carries no margin of its
+   own. */
+.status-header button.circular {
+  min-width: 40px;
+  min-height: 40px;
+  padding: 0;
+  margin: 0;
+  border-radius: 100px;
+}
+
+/* The bubbles' corner: one step smaller, 32px against the corners' 40px, because
+   a bubble carries up to three of them beside every message and they sit beside
+   the text rather than compete with it. */
+.bubble-actions > button {
+  min-width: 32px;
+  min-height: 32px;
+  padding: 0;
+  margin: 4px;
+  border-radius: 100px;
+}
+
+/* Face one, the ghost: no disc until the pointer arrives, the theme's button
+   fill taken off and a soft one put back on hover. The field's picker and the
+   attach plus, the input bar's quiet triggers, so its corner reads as the send
+   circle alone until a hand reaches for either
+The journal's picker and the popover's
+   cog are not ghosts: they sit in the notice and the header row, not over the
+   words, and wear the normal face. */
+.chat-input-bar .model > button,
+.chat-input-bar button.attach {
+  background-color: transparent;
+  background-image: none;
+  border-color: transparent;
+  box-shadow: none;
+  color: alpha(currentColor, 0.7);
+}
+
+.chat-input-bar .model > button:hover,
+.chat-input-bar button.attach:hover {
+  background-color: alpha(currentColor, 0.1);
+  color: currentColor;
+}
+
+/* The dimmed circle: nothing typed yet, or the clock asking, the accent would
+   say otherwise. */
+.chat-input-bar button.send:disabled,
+.chat-notice button.circular:disabled {
+  background-color: alpha(currentColor, 0.08);
+  border-color: transparent;
+  color: alpha(currentColor, 0.5);
+  box-shadow: none;
+}

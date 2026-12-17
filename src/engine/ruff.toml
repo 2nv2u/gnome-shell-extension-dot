@@ -1,0 +1,27 @@
+# Ruff config for the engine daemon (the extension itself is GJS, not linted
+# here). Run from this directory: ruff check .
+
+target-version = "py314"
+line-length = 88 # matches black
+
+exclude = [
+    ".venv",
+    ".pytest_cache",
+    "__pycache__",
+    "models",
+]
+
+[lint]
+select = [
+    "E", "W", "F", "I", "B", "N", "UP", "FAST", "RUF", "TCH"
+]
+ignore = [
+    # Broad excepts are the design: missing deps and best-effort platform
+    # probes must never crash the daemon, handlers return an error string or
+    # degrade to a fallback instead.
+    "BLE001", # blind-except (except Exception)
+    "S110",   # try-except-pass (silent degradation)
+]
+
+[lint.isort]
+known-first-party = ["app", "src"]

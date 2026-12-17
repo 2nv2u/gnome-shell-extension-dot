@@ -1,0 +1,52 @@
+/* =============================================================================================================
+	Dot
+===============================================================================================================
+	Copyright (c) 2026, 2nv2u <info@2nv2u.com>
+	This work is distributed under GPLv3, see LICENSE for more information.
+============================================================================================================= */
+
+/* The verdict control's look, one over two surfaces: the status popover's tool
+   rows and the Tools page's policy rows draw the same set (the widget is
+   assistant/window/verdict.js), so both surfaces load this file — the app
+   through window/style.js, the preferences window through its own provider.
+   */
+
+/* Three linked buttons, compact so the name keeps its room. */
+.verdict > button {
+  padding: 5px 8px;
+  font-size: 0.85em;
+}
+
+/* Allow and Deny wear the gate's colors whether selected or not — the theme
+   fills those solid in both states, so the not-selected one is taken down to a
+   tenth of its color here: the fill says what stands by the verdict, the pale
+   one what it could stand by, and Ask stays the theme's plain button with the
+   theme's checked one. */
+.verdict > button.suggested-action:not(:checked) {
+  background-color: alpha(@accent_color, 0.1);
+  background-image: none;
+  border-color: transparent;
+  box-shadow: none;
+  text-shadow: none;
+  color: @accent_color;
+}
+
+.verdict > button.destructive-action:not(:checked) {
+  background-color: alpha(@error_color, 0.1);
+  background-image: none;
+  border-color: transparent;
+  box-shadow: none;
+  text-shadow: none;
+  color: @error_color;
+}
+
+/* Stripping the fill strips the theme's hover with it, so the pale ones take
+   their feedback back here: a little more of the same colour, still short of
+   the selected one's solid. */
+.verdict > button.suggested-action:not(:checked):hover {
+  background-color: alpha(@accent_color, 0.18);
+}
+
+.verdict > button.destructive-action:not(:checked):hover {
+  background-color: alpha(@error_color, 0.18);
+}

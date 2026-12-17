@@ -1,0 +1,50 @@
+/* =============================================================================================================
+	Dot
+==============================================================================================================
+	Copyright (c) 2026, 2nv2u <info@2nv2u.com>
+	This work is distributed under GPLv3, see LICENSE for more information.
+============================================================================================================= */
+
+/* The A2UI widgets' own stylesheet, a2ui/view.js draws them for the chat's band
+   and the ask popup alike, so their look lives
+   here, next to the builders, and not in the window's styles/. It loads through its
+   own provider (a2ui/style.js): GtkCssProvider.load_from_file resets the
+   provider first (gtkcssprovider.c), so a second file cannot ride the window's.
+   The band's frame (.surface-section, .surface-tabs, .surface-tab-close) stays in
+   styles/surface.css, that is window/surface/section.js's, not the widgets'. */
+
+/* A surface's card is the bubble's card, smaller: one card style in the pane,
+   not a second one. Its padding is the room the widgets keep from the card's
+   inner edge. */
+.a2ui-card {
+  background-color: @card_bg_color;
+  color: @card_fg_color;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+/* A chip row is a row of toggles: the chips keep room between them, the row's
+   spacing plus their own margin. The band's room used to be the buttons' own
+   alone (margin 0); the widgets inside need room, so the chips keep some.
+   */
+.a2ui-chips > button {
+  margin: 2px;
+}
+
+/* A sparkline's bars: the trend's own rungs, the theme's accent, and the height
+   the data asked for. The floor keeps a bar a bar when the
+   trend has many points. */
+.a2-spark-bar {
+  background-color: @accent_bg_color;
+  min-width: 2px;
+}
+
+/* A field keeps room between its label and its control, and from whatever stands
+   below it, the widgets inside a surface are not flush against each other. */
+.a2ui-field > label {
+  margin-bottom: 3px;
+}
+
+.a2ui-field {
+  margin-bottom: 4px;
+}

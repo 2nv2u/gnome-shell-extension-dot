@@ -1,0 +1,122 @@
+/* =============================================================================================================
+	Dot
+===============================================================================================================
+	Copyright (c) 2026, 2nv2u <info@2nv2u.com>
+	This work is distributed under GPLv3, see LICENSE for more information.
+============================================================================================================= */
+
+/* The bar's room in the conversation: padding on the bar, not a margin on the
+   field, because the bar is the slot's one child. */
+.chat-input-bar {
+  padding: 22px 22px 0 22px;
+}
+
+/* The bar's fade band: the slot's own allocation, so it grows with the draft, and
+   its fill is the window's alpha. */
+.chat-composer.over-stream {
+  background-image: linear-gradient(to bottom,
+    alpha(@window_bg_color, 0) 0px,
+    @window_bg_color 22px);
+}
+
+window.transparent .chat-composer.over-stream {
+  background-image: linear-gradient(to bottom,
+    alpha(@window_bg_color, 0) 0%,
+    alpha(@window_bg_color, 0.75) 40%,
+    @window_bg_color 80%);
+}
+
+/* Landing state (empty chat): roomier sides. Longhand, so the room above survives, and no
+   margin: a box centers a child *including* its margin. */
+.chat-input-bar.landing {
+  padding-left: 96px;
+  padding-right: 96px;
+}
+
+/* The slot's other faces (Composer._showFace): the notice in the field's room; its
+   min-height is the wrapped notice's own height. */
+.chat-notice {
+  padding: 22px;
+  min-height: 150px;
+}
+
+/* The journal's face (composer/composer.js): the title row and the notice set its height,
+   the notice's min-height is the two-line no-model notice's, and the corner rides
+   the title's row, not the slot's edge. */
+.chat-notice.journal {
+  padding: 12px 22px 8px 22px;
+  min-height: 0;
+}
+
+/* The landing page's mark: a converter-safe copy of the panel button's face, sized
+   by a length ramp off --dot-h. */
+.landing-mark {
+  opacity: 0.03;
+  background-image: -gtk-recolor(url("../../icons/mark-symbolic.svg"));
+  background-repeat: no-repeat;
+  background-position: 50% 20%;
+  background-size: auto clamp(100px, calc(120px + (var(--dot-h, 200) - 200) * 50px / 300), 250px);
+}
+
+
+/* The field's frame: the box around the text and the corner's button, so the border
+   is not on the scrolling child inside it. */
+.chat-input-bar overlay.input {
+  border: 2px solid alpha(@accent_color, 0);
+  border-radius: 25px;
+  background-color: alpha(currentColor, 0.08);
+}
+
+window.transparent .chat-input-bar overlay.input {
+  backdrop-filter: blur(10px);
+}
+
+
+.chat-input-bar overlay.input:focus-within {
+  border-color: @accent_color;
+}
+
+/* The text's room, on the scrolled window, a `textview` ignores CSS padding; the
+   right 50px clears the send button. */
+.chat-input-bar overlay.input scrolledwindow.input-text {
+  background-color: transparent;
+  padding: 15px 50px 10px 22px;
+}
+
+/* The same room when the corner holds the picker as well: two 48px blocks, so no
+   line of a draft runs under the arrow. */
+.chat-input-bar overlay.input.with-picker scrolledwindow.input-text {
+  padding-right: 98px;
+}
+
+/* The plus button's room on the left, before the words: the text and the
+   placeholder padded around it, the same 40px disc and 4px margin the corner's
+   buttons wear. */
+.chat-input-bar overlay.input.with-attach scrolledwindow.input-text {
+  padding-left: 56px;
+}
+
+/* A scrollbar that may appear raises the field's minimum to its slider's; the 4px
+   floor wins over the theme by provider priority. */
+.chat-input-bar overlay.input scrolledwindow.input-text scrollbar > range > trough > slider {
+  min-height: 4px;
+}
+
+/* A `textview` draws no background of its own, so without these the field is a
+   bare patch of the frame with a cursor in it. */
+.chat-input-bar textview,
+.chat-input-bar textview text {
+  background-color: transparent;
+}
+
+/* The placeholder's margin repeats the scrolled window's padding: the two rules
+   state one inset and have to agree. */
+.chat-input-bar label.input-placeholder {
+  margin: 15px 0 0 24px;
+}
+
+/* The same inset once the plus stands before it: the two left numbers move together.
+   */
+.chat-input-bar overlay.input.with-attach label.input-placeholder {
+  margin-left: 58px;
+}

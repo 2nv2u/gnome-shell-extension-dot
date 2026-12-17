@@ -1,0 +1,49 @@
+# Pylint config for the engine daemon (the extension itself is GJS, not
+# linted here). Run from this directory: pylint .
+#
+# What is switched off below is deliberate, not an oversight: each entry is a
+# pattern this codebase uses on purpose (see AGENTS.md). Everything else should
+# stay silent, run it after touching anything here.
+
+[MAIN]
+max-line-length=100
+ignore-paths=^(\.venv|__pycache__|models)$
+
+[MESSAGES CONTROL]
+disable=
+    # Heavy or optional libraries (kokoro, faster_whisper, sherpa, gi, mcp) are
+    # imported where they are needed so a missing one never breaks the import.
+    import-outside-toplevel,
+    # Broad excepts are the design: missing deps and best-effort probes must
+    # never crash the daemon, handlers return an error string or degrade to a
+    # fallback (same reason as BLE001 in ruff.toml).
+    broad-exception-caught,
+    # D-Bus callbacks and engine callbacks must take arguments they do not use,
+    # and mock engine stubs ignore the arguments of the real ones.
+    unused-argument,
+    # Docstrings where they earn their keep; not enforced on every class.
+    missing-module-docstring,
+    missing-class-docstring,
+    missing-function-docstring,
+    # Registries and small impl classes are data, not APIs.
+    too-few-public-methods,
+    # The two audio families are deliberately parallel, base + mock + engine +
+    # impl-registration loop, mirroring each other (and the app's packages).
+    duplicate-code,
+    # An impl module imports its base to register itself, the base imports its
+    # impls to discover them (factory.py).
+    cyclic-import,
+
+[DESIGN]
+# The daemon's own shape: a few cohesive classes (service, pool, endpoint).
+max-args=8
+max-positional-arguments=8
+max-attributes=25
+max-bool-expr=6
+max-branches=30
+max-locals=25
+max-returns=10
+max-statements=80
+max-nested-blocks=7
+max-public-methods=40
+max-module-lines=1300

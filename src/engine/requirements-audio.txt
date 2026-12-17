@@ -1,0 +1,19 @@
+# Best-effort native audio deps for REAL TTS/STT (NOT part of core requirements).
+#
+# These pull in their heavy native dependencies automatically:
+#   kokoro-onnx    -> onnxruntime, espeakng-loader, phonemizer-fork, colorlog
+#   faster-whisper -> ctranslate2, huggingface-hub, tokenizers, onnxruntime, tqdm
+#
+# On Fedora/Ubuntu (glibc) these install from prebuilt wheels and enable real
+# Kokoro TTS + faster-whisper STT. On Alpine/musl the native deps have no musl
+# wheels, so this install is expected to fail, compile.sh runs it with
+# `|| true`, and the daemon falls back to mock TTS/STT when a lib is missing.
+#
+# They also need a CPython <= 3.14 venv: onnxruntime and ctranslate2 publish
+# wheels only up to cp314, so on a newer interpreter there is nothing to install
+# at all (compile.sh detects this and skips instead of letting pip backtrack).
+#
+# The daemon is a separate process precisely so this matrix does not constrain
+# the UI app: point the app at this venv with DOT_ENGINE_PYTHON.
+kokoro-onnx
+faster-whisper
